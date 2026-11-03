@@ -1,18 +1,1842 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html class="dark" lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mistri Bhai</title>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport">
+  <title>Mistri Bhai — Local Home Services Platform</title>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&amp;display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="src/js/tailwind-config.js"></script>
+  <link rel="stylesheet" href="src/css/app.css">
 </head>
+<body class="bg-surface text-on-surface font-body-md text-body-md min-h-screen flex flex-col antialiased selection:bg-zinc-800 selection:text-white overflow-x-hidden">
 
-<body>
-    <div>
-        <h1> Welcome To Shubham Sir's Workspace </h1>
-        <h2>Let's Get Started </h2>
-        <h3> Website Will BE live Soon </h3>
+  <!-- Screen 1: Welcome Screen -->
+  <div id="screen-welcome" class="screen">
+<main class="flex-1 flex flex-col relative w-full bg-surface pt-safe pb-safe"><div class="flex flex-col w-full px-margin-mobile pb-space-lg select-none">
+<!-- Subtle Decorative Architectural Background Grid Indicator -->
+<div class="relative w-full flex flex-col items-center pt-space-md mb-space-lg">
+<!-- Brand Emblem Frame -->
+<div class="relative flex items-center justify-center w-24 h-24 rounded-xl bg-surface-container shadow-xl overflow-hidden mb-space-md">
+<div class="absolute inset-0 bg-gradient-to-b from-primary/10 via-transparent to-transparent pointer-events-none"></div>
+<img alt="Mistri Bhai Icon Monogram" class="w-16 h-16 object-contain invert brightness-200 contrast-200" src="https://lh3.googleusercontent.com/aida/AEtjO1WgfMUJlYYxA6i0b6vJWRDhH9qWfO3OZUIj2_LTGP4hZqDFP12Jn-NqkVPA1xXBm35_Jr_G_eoaANMYCspwO0p51evhZBOnYqINt-TCKL6kFfdya5x3AqeuL6077V5kidElfwtX7sCI_0Ed7QFXrvVciYo0wIidJujTy7fhJv2h7rjk6LLL_cWaB6DOUKSPdGYOTf2_KmOP6l2qkb8gnpCtopx0dJs6w3X8j1Uj2TY">
+</div>
+<!-- Brand Typography Header -->
+<div class="flex items-center space-x-space-xs mb-space-xs">
+<span class="font-headline-xl-mobile text-headline-xl-mobile text-primary tracking-tight font-medium">Mistri Bhai</span>
+</div>
+
+</div>
+<!-- Hero Value Proposition Bento Grid -->
+<div class="flex flex-col space-y-space-sm mb-space-lg">
+<!-- Value 1: Zero Commission -->
+<div class="bg-surface-container rounded-xl p-space-md shadow-sm transition duration-150 hover:bg-surface-container-high">
+<div class="flex items-start space-x-space-md">
+<div class="flex items-center justify-center w-10 h-10 rounded-lg bg-surface-container-highest text-primary flex-shrink-0">
+<span class="material-symbols-outlined text-primary text-[20px]">currency_rupee</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center space-x-space-xs">
+<h3 class="font-title-md text-title-md text-primary font-medium truncate">Direct &amp; Commission-Free</h3>
+
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mt-0.5 leading-snug">
+            Hire verified electricians, plumbers, and carpenters with 100% free lifetime access and zero hidden brokerage.
+          </p>
+</div>
+</div>
+</div>
+<!-- Value 2: Verified Masters -->
+<div class="bg-surface-container rounded-xl p-space-md shadow-sm transition duration-150 hover:bg-surface-container-high">
+<div class="flex items-start space-x-space-md">
+<div class="flex items-center justify-center w-10 h-10 rounded-lg bg-surface-container-highest text-primary flex-shrink-0">
+<span class="material-symbols-outlined text-primary text-[20px]">verified</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center space-x-space-xs">
+<h3 class="font-title-md text-title-md text-primary font-medium truncate">Verified Guild Masters</h3>
+
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mt-0.5 leading-snug">
+            Background-checked technicians directly in your pin code with genuine community ratings and honest upfront estimates.
+          </p>
+</div>
+</div>
+</div>
+<!-- Value 3: Instant Calling -->
+<div class="bg-surface-container rounded-xl p-space-md shadow-sm transition duration-150 hover:bg-surface-container-high">
+<div class="flex items-start space-x-space-md">
+<div class="flex items-center justify-center w-10 h-10 rounded-lg bg-surface-container-highest text-primary flex-shrink-0">
+<span class="material-symbols-outlined text-primary text-[20px]">call</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center space-x-space-xs">
+<h3 class="font-title-md text-title-md text-primary font-medium truncate">Instant Direct Calling</h3>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mt-0.5 leading-snug">
+            Zero intermediary call routing. Connect instantly via telephone or WhatsApp directly with the technician on duty.
+          </p>
+</div>
+</div>
+</div>
+</div>
+<!-- Interactive Action Section -->
+<div class="flex flex-col space-y-space-sm mb-space-md">
+<!-- Primary CTA -->
+<button class="w-full h-11 bg-primary text-on-primary rounded font-label-md text-label-md font-semibold tracking-wide flex items-center justify-center space-x-space-xs active:bg-secondary-fixed shadow-md transition duration-150" id="get-started-btn" onclick="location.hash='#login'" type="button">
+<span class="">Get Started</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+<!-- Secondary CTA -->
+
+</div>
+<!-- Architectural Trust Guarantee Strip -->
+<div class="flex flex-col items-center pt-space-xs">
+<div class="flex items-center justify-center space-x-space-xs text-on-surface-variant font-label-sm text-label-sm tracking-normal text-center">
+<span class="flex items-center space-x-1">
+<span class="material-symbols-outlined text-[13px] text-outline">check_circle</span>
+<span class="">Zero commission</span>
+</span>
+<span class="text-outline">•</span>
+<span class="flex items-center space-x-1">
+<span class="material-symbols-outlined text-[13px] text-outline">shield</span>
+<span class="">100% Free</span>
+</span>
+<span class="text-outline">•</span>
+<span class="flex items-center space-x-1">
+<span class="material-symbols-outlined text-[13px] text-outline">badge</span>
+<span class="">Verified pros</span>
+</span>
+</div>
+<!-- Geographic Presence Microline -->
+
+</div>
+</div>
+<script>
+  (function() {
+    const getStartedBtn = document.getElementById('get-started-btn');
+    const signInBtn = document.getElementById('sign-in-btn');
+
+    if (getStartedBtn) {
+      getStartedBtn.addEventListener('click', () => {
+        getStartedBtn.classList.add('scale-[0.98]');
+        setTimeout(() => getStartedBtn.classList.remove('scale-[0.98]'), 120);
+      });
+    }
+
+    if (signInBtn) {
+      signInBtn.addEventListener('click', () => {
+        signInBtn.classList.add('scale-[0.98]');
+        setTimeout(() => signInBtn.classList.remove('scale-[0.98]'), 120);
+      });
+    }
+  })();
+</script></main>
+  </div>
+
+  <!-- Screen 2: Login Screen -->
+  <div id="screen-login" class="screen hidden">
+<header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] pt-safe"><div class="h-16 px-gutter-mobile flex items-center justify-between"><div class="flex items-center gap-space-xs"><button aria-label="Go back" class="min-w-[44px] min-h-[44px] flex items-center justify-center text-on-surface hover:text-primary transition-colors" onclick="location.hash='#welcome'" type="button"><span class="material-symbols-outlined text-[20px]">arrow_back_ios_new</span></button><div class="flex items-center gap-space-xs"><img alt="Clean vector graphic emblem isolated on white background. Remove all text completely, including 'MISTRI BHAI' and 'Local Home Services'. Keep strictly and only the house roof outline with the wrench inside forming the letter monogram icon. Pure black symbol on pure white background, sharp vector edges, centered, no text, no words, no letters beneath or around it." class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1WgfMUJlYYxA6i0b6vJWRDhH9qWfO3OZUIj2_LTGP4hZqDFP12Jn-NqkVPA1xXBm35_Jr_G_eoaANMYCspwO0p51evhZBOnYqINt-TCKL6kFfdya5x3AqeuL6077V5kidElfwtX7sCI_0Ed7QFXrvVciYo0wIidJujTy7fhJv2h7rjk6LLL_cWaB6DOUKSPdGYOTf2_KmOP6l2qkb8gnpCtopx0dJs6w3X8j1Uj2TY"><span class="font-label-md text-label-md tracking-wider uppercase text-on-surface">MISTRI BHAI</span></div></div><div class="flex items-center gap-space-xs"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center ml-space-xs"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex-1 flex flex-col relative w-full pt-16 pb-safe bg-surface"><div class="flex flex-col w-full px-gutter-mobile py-space-md">
+<div class="flex flex-col space-y-space-xs mb-space-lg">
+
+<h1 class="font-headline-xl-mobile text-headline-xl-mobile text-on-surface tracking-tight">Welcome back</h1>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+      Sign in with your email and password to access your bookings and trusted mistris.
+    </p>
+</div>
+<form class="flex flex-col space-y-space-md" id="loginForm" onsubmit="event.preventDefault(); location.hash='#home'; return false;">
+<div class="flex flex-col space-y-space-xs">
+<label class="font-label-md text-label-md text-on-surface tracking-wide" for="emailInput">Email Address</label>
+<div class="relative flex items-center bg-surface-container-low rounded-lg transition-colors focus-within:bg-surface-container">
+<div class="absolute left-space-md flex items-center justify-center pointer-events-none text-on-surface-variant">
+<svg class="w-5 h-5 text-on-surface-variant" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewBox="0 0 24 24">
+<rect height="16" rx="2" width="20" x="2" y="4"></rect>
+<path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+</svg>
+</div>
+<input autocomplete="email" class="w-full h-11 pl-12 pr-space-md bg-transparent text-on-surface font-body-md text-body-md placeholder:text-outline focus:outline-none" id="emailInput" placeholder="name@example.com" required="" type="email">
+</div>
+</div>
+<div class="flex flex-col space-y-space-xs">
+<div class="flex items-center justify-between">
+<label class="font-label-md text-label-md text-on-surface tracking-wide" for="passwordInput">Password</label>
+<button class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors focus:outline-none" id="forgotPasswordBtn" onclick="appState.handleForgotPassword()" type="button">
+          Forgot password?
+        </button>
+</div>
+<div class="relative flex items-center bg-surface-container-low rounded-lg transition-colors focus-within:bg-surface-container">
+<div class="absolute left-space-md flex items-center justify-center pointer-events-none text-on-surface-variant">
+<svg class="w-5 h-5 text-on-surface-variant" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewBox="0 0 24 24">
+<rect height="11" rx="2" ry="2" width="18" x="3" y="11"></rect>
+<path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+</svg>
+</div>
+<input autocomplete="current-password" class="w-full h-11 pl-12 pr-12 bg-transparent text-on-surface font-body-md text-body-md placeholder:text-outline focus:outline-none" id="passwordInput" placeholder="••••••••" required="" type="password">
+<button aria-label="Toggle password visibility" class="absolute right-space-md flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors focus:outline-none p-1" id="togglePassword" type="button">
+<svg class="w-5 h-5" fill="none" id="eyeIcon" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewBox="0 0 24 24">
+<path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"></path>
+<circle cx="12" cy="12" r="3"></circle>
+</svg>
+<svg class="w-5 h-5 hidden" fill="none" id="eyeOffIcon" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewBox="0 0 24 24">
+<path d="M9.88 9.88a3 3 0 1 0 4.24 4.24"></path>
+<path d="M10.73 5.08A10.43 10.43 0 0 1 12 5c7 0 10 7 10 7a13.16 13.16 0 0 1-1.67 2.68"></path>
+<path d="M6.61 6.61A13.526 13.526 0 0 0 2 12s3 7 10 7a9.74 9.74 0 0 0 5.39-1.61"></path>
+<line x1="2" x2="22" y1="2" y2="22"></line>
+</svg>
+</button>
+</div>
+</div>
+<button class="w-full h-11 mt-space-xs bg-primary text-on-primary font-label-md text-label-md uppercase tracking-wider rounded-lg flex items-center justify-center hover:bg-secondary-fixed transition-all active:scale-[0.99] shadow-sm" id="submitBtn" type="submit">
+      Sign In
+    </button>
+</form>
+
+<div class="flex flex-col space-y-space-sm">
+
+</div>
+
+<div class="mt-space-lg mb-space-sm text-center">
+<p class="font-body-md text-body-md text-on-surface-variant">
+      Don't have an account? 
+      <a class="font-label-md text-label-md text-primary hover:underline ml-space-xs transition-colors" href="#register">Sign Up</a>
+</p>
+</div>
+</div>
+<script>
+  (function() {
+    const passwordInput = document.getElementById('passwordInput');
+    const togglePassword = document.getElementById('togglePassword');
+    const eyeIcon = document.getElementById('eyeIcon');
+    const eyeOffIcon = document.getElementById('eyeOffIcon');
+
+    if (togglePassword && passwordInput && eyeIcon && eyeOffIcon) {
+      togglePassword.addEventListener('click', function() {
+        const isPassword = passwordInput.getAttribute('type') === 'password';
+        passwordInput.setAttribute('type', isPassword ? 'text' : 'password');
+        eyeIcon.classList.toggle('hidden', isPassword);
+        eyeOffIcon.classList.toggle('hidden', !isPassword);
+      });
+    }
+
+    const otpBtn = document.getElementById('otpSignInBtn');
+    if (otpBtn) {
+      otpBtn.addEventListener('click', function() {
+        const originalText = otpBtn.innerHTML;
+        otpBtn.innerHTML = `
+          <svg class="animate-spin w-5 h-5 text-on-surface" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+            <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+            <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v8H4z"></path>
+          </svg>
+          <span>Requesting OTP...</span>
+        `;
+        setTimeout(() => {
+          otpBtn.innerHTML = originalText;
+        }, 1200);
+      });
+    }
+  })();
+</script></main>
+  </div>
+
+  <!-- Screen 3: Home Screen -->
+  <div id="screen-home" class="screen hidden">
+<header class="fixed top-0 w-full z-50 pt-safe bg-[#131313]/90 backdrop-blur-xl border-b border-[#2a2a2a] shadow-sm"><div class="h-16 px-gutter-mobile flex items-center justify-between gap-space-sm"><div class="flex items-center gap-2.5 min-w-0"><img alt="Mistri Bhai Logo" class="h-8 w-8 object-contain invert" src="https://lh3.googleusercontent.com/aida/AEtjO1WgfMUJlYYxA6i0b6vJWRDhH9qWfO3OZUIj2_LTGP4hZqDFP12Jn-NqkVPA1xXBm35_Jr_G_eoaANMYCspwO0p51evhZBOnYqINt-TCKL6kFfdya5x3AqeuL6077V5kidElfwtX7sCI_0Ed7QFXrvVciYo0wIidJujTy7fhJv2h7rjk6LLL_cWaB6DOUKSPdGYOTf2_KmOP6l2qkb8gnpCtopx0dJs6w3X8j1Uj2TY"/><span class="font-bold text-lg tracking-tight text-white">Mistri Bhai</span></div><div class="flex items-center gap-space-sm flex-shrink-0"><button aria-label="Profile" onclick="location.hash='#profile'" class="w-9 h-9 rounded-full cursor-pointer bg-[#1c1b1b] border border-[#2a2a2a] flex items-center justify-center flex-shrink-0 hover:bg-[#2a2a2a] active:scale-95 transition-all"><span class="material-symbols-outlined text-[#e5e2e1] text-[20px]">person</span></button></div></div></header><main class="flex-1 w-full bg-[#131313] pt-16 pb-24"><div class="flex flex-col w-full px-gutter-mobile space-y-space-md pb-6 text-[#e5e2e1]">
+<!-- Location Bar & Membership Context -->
+<div class="flex items-center justify-between p-space-md bg-[#1c1b1b] rounded-xl border border-[#2a2a2a]">
+<div class="flex items-center gap-space-sm min-w-0">
+<span class="material-symbols-outlined text-[18px] text-zinc-400 flex-shrink-0">location_on</span>
+<div class="flex items-baseline gap-space-xs truncate">
+<span class="font-label-sm text-label-sm text-zinc-400 tracking-widest uppercase">LOCATION:</span>
+<span class="font-label-md text-label-md text-white font-semibold truncate"><span class="current-location-text">Indiranagar, Bengaluru</span></span>
+</div>
+</div>
+<button onclick="appModals.openLocationModal()" class="flex items-center gap-0.5 text-zinc-400 hover:text-white active:opacity-70 transition-colors flex-shrink-0 cursor-pointer" type="button">
+<span class="font-label-sm text-label-sm font-semibold tracking-widest uppercase">CHANGE &gt;</span>
+</button>
+</div>
+<!-- User Greeting & PRO Status -->
+<div class="flex items-end justify-between pt-space-xs pb-space-xs">
+<div>
+<div class="font-label-sm text-label-sm uppercase tracking-widest text-zinc-400">Welcome Back</div>
+<h1 class="font-headline-xl-mobile text-headline-xl-mobile text-white tracking-tight font-semibold mt-0.5">Good morning, Arjun</h1>
+</div>
+</div>
+<!-- Top Service Shortcuts (2x2 Grid, Clean Vector SVGs) -->
+<section class="space-y-space-sm pt-space-xs">
+<div class="flex items-center justify-between">
+<h2 class="font-title-md text-title-md text-white font-semibold tracking-tight">On-Demand Services</h2>
+</div>
+<div class="grid grid-cols-2 gap-space-sm">
+<!-- Electrician -->
+<button class="group bg-[#1c1b1b] hover:bg-[#222222] p-space-md rounded-xl text-left border border-[#2a2a2a] transition-all active:scale-[0.98] flex flex-col justify-between min-h-[148px]" type="button" onclick="location.hash=\'#services\'">
+<div class="w-10 h-10 rounded-lg bg-[#2a2a2a] border border-[#353534] flex items-center justify-center text-white group-hover:bg-white group-hover:text-black transition-colors shadow-sm">
+<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.75" viewbox="0 0 24 24">
+<path d="M13 10V3L4 14h7v7l9-11h-7z" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</div>
+<div>
+<div class="font-title-md text-title-md text-white font-semibold">Electrician</div>
+<div class="font-body-sm text-body-sm text-zinc-400 mt-0.5 line-clamp-1">Power trips &amp; repairs</div>
+</div>
+</button>
+<!-- Plumber -->
+<button class="group bg-[#1c1b1b] hover:bg-[#222222] p-space-md rounded-xl text-left border border-[#2a2a2a] transition-all active:scale-[0.98] flex flex-col justify-between min-h-[148px]" type="button" onclick="location.hash=\'#services\'">
+<div class="w-10 h-10 rounded-lg bg-[#2a2a2a] border border-[#353534] flex items-center justify-center text-white group-hover:bg-white group-hover:text-black transition-colors shadow-sm">
+<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.75" viewbox="0 0 24 24">
+<path d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</div>
+<div>
+<div class="font-title-md text-title-md text-white font-semibold">Plumber</div>
+<div class="font-body-sm text-body-sm text-zinc-400 mt-0.5 line-clamp-1">Leaks &amp; motor lines</div>
+</div>
+</button>
+<!-- House Help / Sanitization -->
+<button class="group bg-[#1c1b1b] hover:bg-[#222222] p-space-md rounded-xl text-left border border-[#2a2a2a] transition-all active:scale-[0.98] flex flex-col justify-between min-h-[148px]" type="button" onclick="location.hash=\'#services\'">
+<div class="w-10 h-10 rounded-lg bg-[#2a2a2a] border border-[#353534] flex items-center justify-center text-white group-hover:bg-white group-hover:text-black transition-colors shadow-sm">
+<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.75" viewbox="0 0 24 24">
+<path d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</div>
+<div>
+<div class="font-title-md text-title-md text-white font-semibold">House Help</div>
+<div class="font-body-sm text-body-sm text-zinc-400 mt-0.5 line-clamp-1">Deep sanitization</div>
+</div>
+</button>
+<!-- Carpenter -->
+<button class="group bg-[#1c1b1b] hover:bg-[#222222] p-space-md rounded-xl text-left border border-[#2a2a2a] transition-all active:scale-[0.98] flex flex-col justify-between min-h-[148px]" type="button" onclick="location.hash=\'#services\'">
+<div class="w-10 h-10 rounded-lg bg-[#2a2a2a] border border-[#353534] flex items-center justify-center text-white group-hover:bg-white group-hover:text-black transition-colors shadow-sm">
+<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.75" viewbox="0 0 24 24">
+<path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</div>
+<div>
+<div class="font-title-md text-title-md text-white font-semibold">Carpenter</div>
+<div class="font-body-sm text-body-sm text-zinc-400 mt-0.5 line-clamp-1">Lockouts &amp; fixtures</div>
+</div>
+</button>
+</div>
+</section>
+<!-- Featured Verified Craftspeople in Bengaluru -->
+<section class="space-y-space-sm pt-space-xs">
+<div class="flex items-center justify-between">
+<div>
+<h2 class="font-title-md text-title-md text-white font-semibold tracking-tight">Bengaluru Guild Masters</h2>
+<p class="font-body-sm text-body-sm text-zinc-400">Verified background-checked specialists</p>
+</div>
+</div>
+<!-- Craftsperson Card 1 -->
+<div class="bg-[#1c1b1b] p-space-md rounded-xl border border-[#2a2a2a] flex flex-col space-y-space-md shadow-sm">
+<div class="flex items-center gap-space-md">
+<div class="w-14 h-14 rounded-lg bg-zinc-800 flex-shrink-0 overflow-hidden relative border border-[#2a2a2a]">
+<img class="w-full h-full object-cover" data-alt="Close-up portrait of an Indian master technician wearing a dark structured minimalist work uniform, confident expression, sharp lighting against a dark studio background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdwDnJYNDnDz15-Bx08tBpyD2skJPC6bM3K4IIN7oJIf43mOsiAq6J3dxSxRVfPHI84R6ckcXAsTByocALPQ2x3dPDfVgU_4gEcp1WsWfPXDkNvfxQGd6SOXJ3WX9SEI7P1hPhjL1CFHjjn1bR4d4rM7l_srzM__Q_v0HMUoKgtYphNB7tKu0XgBQiwOub1FFd97lN2EgJuYVlMZWxAWYMdPY-7yeYOIWfv3srbzg"/>
+<div class="absolute bottom-1 right-1 w-3.5 h-3.5 rounded-full bg-white flex items-center justify-center">
+<span class="material-symbols-outlined text-[10px] text-black">check</span>
+</div>
+</div>
+<div class="min-w-0 flex-1">
+<div class="flex items-center justify-between">
+<h3 class="font-title-md text-title-md text-white font-semibold truncate">Rajesh Sharma</h3>
+<span class="font-mono-metric text-mono-metric text-white font-semibold">₹350/hr</span>
+</div>
+<p class="font-body-sm text-body-sm text-zinc-400 truncate">Master Electrician • 12 Yrs Exp</p>
+<div class="flex items-center gap-2 mt-1">
+<span class="font-label-sm text-label-sm text-white font-semibold flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[13px] text-amber-400" style="font-variation-settings: 'FILL' 1;">star</span>
+              4.98
+            </span>
+<span class="text-zinc-600 font-label-sm">•</span>
+<span class="font-label-sm text-label-sm text-zinc-400">840+ Completed</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-space-sm pt-space-xs">
+<button onclick="appModals.openArtisanProfile('rajesh')" class="flex-1 h-9 bg-transparent border border-[#353534] hover:bg-[#2a2a2a] text-zinc-200 rounded-lg font-label-md text-label-md font-medium transition-colors shadow-sm cursor-pointer" type="button">
+          View Profile
+        </button>
+<button onclick="appModals.openBookService('rajesh')" class="flex-1 h-9 bg-white text-black hover:bg-zinc-200 rounded-lg font-label-md text-label-md font-semibold transition-colors shadow-sm cursor-pointer" type="button">
+          Book Again
+        </button>
+</div>
+</div>
+<!-- Craftsperson Card 2 -->
+<div class="bg-[#1c1b1b] p-space-md rounded-xl border border-[#2a2a2a] flex flex-col space-y-space-md shadow-sm">
+<div class="flex items-center gap-space-md">
+<div class="w-14 h-14 rounded-lg bg-zinc-800 flex-shrink-0 overflow-hidden relative border border-[#2a2a2a]">
+<img class="w-full h-full object-cover" data-alt="Portrait of an Indian professional domestic sanitization specialist wearing a clean dark utility apron, neutral poised expression, subtle dramatic chiaroscuro lighting on dark background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCen0Lb3GVsiRlCTR2gNHEmYRnQUAwjs313Ipony4-PRzPvk1_v60DcRkFfDODeq7nRS1ZpMeQv0J6fQHD9TGGYegoWHnSjnvGJKcgiszQjZBWHRf_ywGtVb--KI6HGcYqSn8I9J_2mHOHpVjLnfQZKiCMpJCt2wO__PpXZHIAgxkUzuxtJlkDLZLEyC6eOfclFfzc53TybyoEQ1pIsNErylexcP8JKsmFFXMQzuaw"/>
+<div class="absolute bottom-1 right-1 w-3.5 h-3.5 rounded-full bg-white flex items-center justify-center">
+<span class="material-symbols-outlined text-[10px] text-black">check</span>
+</div>
+</div>
+<div class="min-w-0 flex-1">
+<div class="flex items-center justify-between">
+<h3 class="font-title-md text-title-md text-white font-semibold truncate">Sunita Devi</h3>
+<span class="font-mono-metric text-mono-metric text-white font-semibold">₹250/hr</span>
+</div>
+<p class="font-body-sm text-body-sm text-zinc-400 truncate">Deep Sanitization &amp; House Help</p>
+<div class="flex items-center gap-2 mt-1">
+<span class="font-label-sm text-label-sm text-white font-semibold flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[13px] text-amber-400" style="font-variation-settings: 'FILL' 1;">star</span>
+              4.95
+            </span>
+<span class="text-zinc-600 font-label-sm">•</span>
+<span class="font-label-sm text-label-sm text-zinc-400">1,210+ Completed</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-space-sm pt-space-xs">
+<button onclick="appModals.openArtisanProfile('sunita')" class="flex-1 h-9 bg-transparent border border-[#353534] hover:bg-[#2a2a2a] text-zinc-200 rounded-lg font-label-md text-label-md font-medium transition-colors shadow-sm cursor-pointer" type="button">
+          View Profile
+        </button>
+<button onclick="appModals.openBookService('sunita')" class="flex-1 h-9 bg-white text-black hover:bg-zinc-200 rounded-lg font-label-md text-label-md font-semibold transition-colors shadow-sm cursor-pointer" type="button">
+          Book Again
+        </button>
+</div>
+</div>
+</section>
+</div></main>
+  </div>
+
+  <!-- Screen 4: Services / User Discovery Screen -->
+  <div id="screen-services" class="screen hidden">
+<header class="fixed top-0 w-full z-50 pt-safe bg-[#131313]/90 backdrop-blur-xl border-b border-[#2a2a2a] shadow-sm"><div class="h-16 px-gutter-mobile flex items-center justify-between gap-space-sm"><div class="flex items-center gap-2.5 min-w-0"><div class="w-9 h-9 flex items-center justify-center overflow-hidden flex-shrink-0"><img alt="Mistri Bhai Icon" class="w-full h-full object-contain filter invert" src="https://lh3.googleusercontent.com/aida/AEtjO1WgfMUJlYYxA6i0b6vJWRDhH9qWfO3OZUIj2_LTGP4hZqDFP12Jn-NqkVPA1xXBm35_Jr_G_eoaANMYCspwO0p51evhZBOnYqINt-TCKL6kFfdya5x3AqeuL6077V5kidElfwtX7sCI_0Ed7QFXrvVciYo0wIidJujTy7fhJv2h7rjk6LLL_cWaB6DOUKSPdGYOTf2_KmOP6l2qkb8gnpCtopx0dJs6w3X8j1Uj2TY"></div><span class="font-bold text-lg tracking-tight text-white truncate">Mistri Bhai</span></div><div class="flex items-center gap-space-sm flex-shrink-0"><button class="w-9 h-9 rounded-full bg-[#1c1b1b] border border-[#2a2a2a] flex items-center justify-center flex-shrink-0 text-[#e5e2e1] hover:bg-[#2a2a2a] transition-colors cursor-pointer" type="button" onclick="location.hash='#profile'"><span class="material-symbols-outlined text-[20px]">person</span></button></div></div></header><main class="flex-1 w-full bg-[#131313] pt-16 pb-24"><div class="flex flex-col w-full text-on-surface">
+<!-- Container Content -->
+<div class="relative w-full px-gutter-mobile pt-space-sm pb-space-lg flex flex-col gap-space-md"><!-- Top Location Bar -->
+<div class="w-full flex items-center justify-between p-space-sm rounded-lg bg-[#1c1b1b] border border-[#2a2a2a] shadow-xs">
+<div class="flex items-center gap-space-xs min-w-0">
+<svg class="w-4 h-4 text-[#8e9192] flex-shrink-0" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+<path d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-[#8e9192] flex-shrink-0">Location:</span>
+<span class="font-body-sm text-body-sm text-white font-semibold truncate"><span class="current-location-text">Indiranagar, Bengaluru</span></span>
+</div>
+<button onclick="appModals.openLocationModal()" class="px-space-sm py-0.5 rounded text-[#c4c7c8] hover:text-white transition-colors font-label-sm text-label-sm uppercase tracking-widest flex items-center gap-0.5 flex-shrink-0 cursor-pointer" type="button">
+        Change
+        <svg class="w-3 h-3" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+<path d="M8.25 4.5l7.5 7.5-7.5 7.5" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</button>
+</div>
+<!-- Search Input Container -->
+<div class="relative w-full">
+<div class="absolute inset-y-0 left-0 pl-space-md flex items-center pointer-events-none">
+<svg class="w-4 h-4 text-[#8e9192]" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+<path d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</div>
+<input class="w-full h-11 pl-10 pr-space-md bg-[#1c1b1b] border border-[#2a2a2a] text-white placeholder:text-[#8e9192] font-body-md text-body-md rounded-lg focus:outline-none focus:border-white focus:ring-1 focus:ring-white transition-all shadow-xs" id="service-search-input" oninput="appState.handleServiceSearch(this.value)" placeholder="Search verified craftspeople &amp; services..." type="text">
+</div>
+<!-- Category Selector -->
+<div class="flex flex-col gap-space-xs pt-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-[#8e9192] font-semibold">CATEGORIES</span>
+</div>
+<div class="grid grid-cols-4 gap-y-4 gap-x-2 pt-2 pb-1 select-none overflow-x-hidden w-full">
+<button onclick="appState.filterByCategory('Electrician')" class="category-filter-btn group flex flex-col items-center flex-shrink-0 focus:outline-none cursor-pointer" data-category="Electrician" type="button"><div class="w-14 h-14 rounded-full bg-[#1c1b1b] border border-[#2a2a2a] hover:border-white group-hover:bg-white transition-all flex items-center justify-center text-[#e5e2e1] group-hover:text-black shadow-xs mx-auto"><svg class="w-6 h-6 transition-transform group-hover:scale-110" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><path d="M9.663 17h4.674M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><span class="font-label-sm text-[11px] font-medium tracking-tight text-[#c4c7c8] group-hover:text-white transition-colors text-center mt-1.5">Electrician</span></button>
+<button onclick="appState.filterByCategory('Plumber')" class="category-filter-btn group flex flex-col items-center flex-shrink-0 focus:outline-none cursor-pointer" data-category="Plumber" type="button"><div class="w-14 h-14 rounded-full bg-[#1c1b1b] border border-[#2a2a2a] hover:border-white group-hover:bg-white transition-all flex items-center justify-center text-[#e5e2e1] group-hover:text-black shadow-xs mx-auto"><svg class="w-6 h-6 transition-transform group-hover:scale-110" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><path d="M3 10h11a3 3 0 013 3v2m-6-8V4m-3 0h6m-3 14.5c0 1.38-1.12 2.5-2.5 2.5S8 19.88 8 18.5c0-1.2 2.5-4 2.5-4s2.5 2.8 2.5 4zM3 8v4" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><span class="font-label-sm text-[11px] font-medium tracking-tight text-[#c4c7c8] group-hover:text-white transition-colors text-center mt-1.5">Plumber</span></button>
+<button onclick="appState.filterByCategory('Carpenter')" class="category-filter-btn group flex flex-col items-center flex-shrink-0 focus:outline-none cursor-pointer" data-category="Carpenter" type="button"><div class="w-14 h-14 rounded-full bg-[#1c1b1b] border border-[#2a2a2a] hover:border-white group-hover:bg-white transition-all flex items-center justify-center text-[#e5e2e1] group-hover:text-black shadow-xs mx-auto"><svg class="w-6 h-6 transition-transform group-hover:scale-110" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><path d="M14.5 10l5.5-5.5a2.121 2.121 0 00-3-3L11.5 7m3 3l-8 8a2 2 0 01-2.828-2.828l8-8m-3 3l2 2m4.5-5.5l2 2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M19 14v4m-2-2h4" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><span class="font-label-sm text-[11px] font-medium tracking-tight text-[#c4c7c8] group-hover:text-white transition-colors text-center mt-1.5">Carpenter</span></button>
+<button onclick="appState.filterByCategory('Mason')" class="category-filter-btn group flex flex-col items-center flex-shrink-0 focus:outline-none cursor-pointer" data-category="Mason" type="button"><div class="w-14 h-14 rounded-full bg-[#1c1b1b] border border-[#2a2a2a] hover:border-white group-hover:bg-white transition-all flex items-center justify-center text-[#e5e2e1] group-hover:text-black shadow-xs mx-auto"><svg class="w-6 h-6 transition-transform group-hover:scale-110" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><path d="M14 6l6 6-8 5-4-3 6-8zm-4 4l-4-4m-2 2l4 4m-4-2H2m1 14h18M4 18h16M3 14h18" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><span class="font-label-sm text-[11px] font-medium tracking-tight text-[#c4c7c8] group-hover:text-white transition-colors text-center mt-1.5">Mason</span></button>
+<button onclick="appState.filterByCategory('House Help')" class="category-filter-btn group flex flex-col items-center flex-shrink-0 focus:outline-none cursor-pointer" data-category="House Help" type="button"><div class="w-14 h-14 rounded-full bg-[#1c1b1b] border border-[#2a2a2a] hover:border-white group-hover:bg-white transition-all flex items-center justify-center text-[#e5e2e1] group-hover:text-black shadow-xs mx-auto"><svg class="w-6 h-6 transition-transform group-hover:scale-110" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><path d="M19 3L11 11m0 0l-1.5-1.5a2 2 0 00-2.828 0l-.879.879a2 2 0 000 2.828l3.414 3.414a2 2 0 002.828 0l.879-.879a2 2 0 000-2.828L11 11zm-5.5 5.5l-3 3a3 3 0 004.243 4.243l3-3m-6.5.5l-1 2m3.5-1.5l-.5 2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M4 7l1 1m-1 3h2" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><span class="font-label-sm text-[11px] font-medium tracking-tight text-[#c4c7c8] group-hover:text-white transition-colors text-center mt-1.5">House Help</span></button>
+<button onclick="appState.filterByCategory('Painter')" class="category-filter-btn group flex flex-col items-center flex-shrink-0 focus:outline-none cursor-pointer" data-category="Painter" type="button"><div class="w-14 h-14 rounded-full bg-[#1c1b1b] border border-[#2a2a2a] hover:border-white group-hover:bg-white transition-all flex items-center justify-center text-[#e5e2e1] group-hover:text-black shadow-xs mx-auto"><svg class="w-6 h-6 transition-transform group-hover:scale-110" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><path d="M7 3h10a1 1 0 011 1v3a1 1 0 01-1 1H7a1 1 0 01-1-1V4a1 1 0 011-1z" stroke-linecap="round" stroke-linejoin="round"></path><path d="M18 5.5h2a1 1 0 011 1v4a1 1 0 01-1 1h-8v3m0 0h2a1 1 0 011 1v4a1 1 0 01-1 1h-2a1 1 0 01-1-1v-4a1 1 0 011-1z" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><span class="font-label-sm text-[11px] font-medium tracking-tight text-[#c4c7c8] group-hover:text-white transition-colors text-center mt-1.5">Painter</span></button>
+<button onclick="appState.filterByCategory('Appliance')" class="category-filter-btn group flex flex-col items-center flex-shrink-0 focus:outline-none cursor-pointer" data-category="Appliance" type="button"><div class="w-14 h-14 rounded-full bg-[#1c1b1b] border border-[#2a2a2a] hover:border-white group-hover:bg-white transition-all flex items-center justify-center text-[#e5e2e1] group-hover:text-black shadow-xs mx-auto"><svg class="w-6 h-6 transition-transform group-hover:scale-110" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><rect height="18" rx="2" width="16" x="4" y="3"></rect><circle cx="12" cy="13" r="4.5"></circle><path d="M8 6.5h2m4 0h2" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><span class="font-label-sm text-[11px] font-medium tracking-tight text-[#c4c7c8] group-hover:text-white transition-colors text-center mt-1.5">Appliance</span></button>
+<button onclick="appState.filterByCategory('Welder')" class="category-filter-btn group flex flex-col items-center flex-shrink-0 focus:outline-none cursor-pointer" data-category="Welder" type="button"><div class="w-14 h-14 rounded-full bg-[#1c1b1b] border border-[#2a2a2a] hover:border-white group-hover:bg-white transition-all flex items-center justify-center text-[#e5e2e1] group-hover:text-black shadow-xs mx-auto"><svg class="w-6 h-6 transition-transform group-hover:scale-110" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><path d="M7 4h10a4 4 0 014 4v5c0 4.418-4 7-9 7s-9-2.582-9-7V8a4 4 0 014-4z" stroke-linecap="round" stroke-linejoin="round"></path><rect height="4" rx="1" width="8" x="8" y="8"></rect><path d="M12 16v2m-3-1h6" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><span class="font-label-sm text-[11px] font-medium tracking-tight text-[#c4c7c8] group-hover:text-white transition-colors text-center mt-1.5">Welder</span></button>
+</div>
+</div>
+<!-- Verified Specialists Heading -->
+<div class="flex items-center justify-between pt-space-xs">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-[#8e9192] font-semibold">NEARBY VERIFIED SPECIALISTS</span>
+<span class="font-mono-metric text-mono-metric text-[#c4c7c8]">Active 12</span>
+</div>
+<!-- Specialists List Container -->
+<div id="specialists-list" class="space-y-space-md">
+<!-- Provider 1: Rajesh Sharma -->
+<div class="specialist-card w-full bg-[#1c1b1b]" data-category="Electrician" data-name="Rajesh Sharma" rounded-lg p-space-md flex flex-col gap-space-md border border-[#2a2a2a] shadow-sm transition-all">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="relative w-12 h-12 rounded-full overflow-hidden flex-shrink-0 bg-[#201f1f] border border-[#2a2a2a] shadow-inner">
+<img class="w-full h-full object-cover" data-alt="Monochrome portrait of Rajesh Sharma, master electrician" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA_EvmLp4S5CouP43LdwSkErCtBhWCEpI9SASXGXQMocrMJvJytwSV0J7r7ReV4u16KUVbfXfjkcxdHB_6xlq6zGLWOsWbETDaP234T5LpTB9CmWA1cp0HW8we1Y01d-gNSdFIxRsTP-z3zn4uecI1PZ2ahetxBWhHqaBjBNeci4rn-Zv5ZvTpLLBRjLbtBB7UbrK_Rt2q-0Fd3PM0-xHfUkzdh6sR04TE8PRFwXPE">
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1.5">
+<h2 class="font-headline-sm text-headline-sm text-white tracking-tight truncate">Rajesh Sharma</h2>
+<!-- Verification Seal Badge -->
+<div class="flex items-center justify-center w-4 h-4 rounded-full bg-white text-black flex-shrink-0 shadow-xs" title="Verified Specialist">
+<svg class="w-2.5 h-2.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24">
+<path d="M4.5 12.75l6 6 9-13.5" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</div>
+</div>
+<span class="font-body-sm text-body-sm text-[#8e9192] truncate">Master Electrician • High-Voltage &amp; Inverter</span>
+</div>
+</div>
+<!-- Status Pill -->
+<span class="px-space-sm py-0.5 rounded-full bg-[#201f1f] text-white border border-[#2a2a2a] font-label-sm text-[10px] uppercase tracking-wider flex-shrink-0 font-medium">
+          AVAILABLE TODAY
+        </span>
+</div>
+<!-- Metrics Row -->
+<div class="grid grid-cols-3 gap-2 py-space-sm bg-[#131313] border border-[#2a2a2a] rounded-lg p-2">
+<div class="flex flex-col items-center justify-center">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-[#8e9192]">SCORE</span>
+<div class="flex items-center gap-1 mt-0.5">
+<svg class="w-3.5 h-3.5 text-white" fill="currentColor" viewBox="0 0 20 20">
+<path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+</svg>
+<span class="font-mono-metric text-mono-metric text-white">4.98</span>
+<span class="font-body-sm text-[11px] text-[#8e9192]">(214)</span>
+</div>
+</div>
+<div class="flex flex-col items-center justify-center">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-[#8e9192]">STANDARD</span>
+<span class="font-mono-metric text-mono-metric text-white mt-0.5">₹350 / hr</span>
+</div>
+<div class="flex flex-col items-center justify-center">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-[#8e9192]">RADIUS</span>
+<span class="font-mono-metric text-mono-metric text-white mt-0.5">1.2 km</span>
+</div>
+</div>
+<!-- Action Button -->
+<button class="w-full h-11 rounded-lg bg-white text-black font-label-md text-label-md tracking-wider uppercase flex items-center justify-center gap-space-xs hover:bg-neutral-200 active:scale-[0.99] transition-all shadow-sm" type="button">
+<span class="" onclick="location.hash='#bookings'">REQUEST SERVICE</span>
+<svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+<path d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</button>
+</div>
+<!-- Provider 2: Sunita Devi -->
+<div class="specialist-card w-full bg-[#1c1b1b]" data-category="House Help" data-name="Sunita Devi" rounded-lg p-space-md flex flex-col gap-space-md border border-[#2a2a2a] shadow-sm transition-all">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="relative w-12 h-12 rounded-full overflow-hidden flex-shrink-0 bg-[#201f1f] border border-[#2a2a2a] shadow-inner">
+<img class="w-full h-full object-cover" data-alt="Monochrome portrait of Sunita Devi, house help specialist" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD0n3nP1Kwk8MyM6IKjKMPoiGiZAdODJKdAiDtjf_F7byLjZXWzyVoNBZ_nnzghBIbYWFAyjzb22F1uCTgTrQwscdGW9vDwXP4MtxmXZfYnUCtgrEpe370FkZfTG6MVI_CSVYX9T_7Uedkjc2ul7yCvwOfk89Bv9L1F-5PYr-RFPFQswix9r4GVo3YF2la10fO-qUt9Dsa6_GGnP1lP49hfO6bUdWGR7OtNFc17GaY">
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1.5">
+<h2 class="font-headline-sm text-headline-sm text-white tracking-tight truncate">Sunita Devi</h2>
+<!-- Verification Seal Badge -->
+<div class="flex items-center justify-center w-4 h-4 rounded-full bg-white text-black flex-shrink-0 shadow-xs" title="Verified Specialist">
+<svg class="w-2.5 h-2.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24">
+<path d="M4.5 12.75l6 6 9-13.5" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</div>
+</div>
+<span class="font-body-sm text-body-sm text-[#8e9192] truncate">House Help &amp; Deep Sanitization</span>
+</div>
+</div>
+<!-- Status Pill -->
+<span class="px-space-sm py-0.5 rounded-full bg-[#201f1f] text-white border border-[#2a2a2a] font-label-sm text-[10px] uppercase tracking-wider flex-shrink-0 font-medium">
+          AVAILABLE TODAY
+        </span>
+</div>
+<!-- Metrics Row -->
+<div class="grid grid-cols-3 gap-2 py-space-sm bg-[#131313] border border-[#2a2a2a] rounded-lg p-2">
+<div class="flex flex-col items-center justify-center">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-[#8e9192]">SCORE</span>
+<div class="flex items-center gap-1 mt-0.5">
+<svg class="w-3.5 h-3.5 text-white" fill="currentColor" viewBox="0 0 20 20">
+<path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+</svg>
+<span class="font-mono-metric text-mono-metric text-white">4.95</span>
+<span class="font-body-sm text-[11px] text-[#8e9192]">(188)</span>
+</div>
+</div>
+<div class="flex flex-col items-center justify-center">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-[#8e9192]">STANDARD</span>
+<span class="font-mono-metric text-mono-metric text-white mt-0.5">₹250 / hr</span>
+</div>
+<div class="flex flex-col items-center justify-center">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-[#8e9192]">RADIUS</span>
+<span class="font-mono-metric text-mono-metric text-white mt-0.5">2.4 km</span>
+</div>
+</div>
+<!-- Action Button -->
+<button class="w-full h-11 rounded-lg bg-white text-black font-label-md text-label-md tracking-wider uppercase flex items-center justify-center gap-space-xs hover:bg-neutral-200 active:scale-[0.99] transition-all shadow-sm" type="button">
+<span class="" onclick="location.hash='#bookings'">REQUEST SERVICE</span>
+<svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+<path d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</button>
+</div>
+<!-- Provider 3: Vikram Singh -->
+<div class="specialist-card w-full bg-[#1c1b1b]" data-category="Carpenter" data-name="Vikram Singh" rounded-lg p-space-md flex flex-col gap-space-md border border-[#2a2a2a] shadow-sm transition-all">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="relative w-12 h-12 rounded-full overflow-hidden flex-shrink-0 bg-[#201f1f] border border-[#2a2a2a] shadow-inner">
+<img class="w-full h-full object-cover" data-alt="Monochrome portrait of Vikram Singh, master carpenter" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJyl_Op6k5xtD67yUpNn08Oh1ZaRQlJ9neMXI7YZmJFxBr7cgTWaQvPsht2VcxicW27h13Ld6pPcc1jXBIrkmTZD8zsDFH04cuurewRWa8PrNgQaN0nM1rX-74EgAA6FXUM5hgUZx8QenmAKMkWu_TWj9ovMJRNHBtes-qrbuCd4ir0WWiqNQ_YBDKnseKkY76UGY7L8523jekD_BwJ5XAHY47ywA22HGjz0Bpoo0">
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1.5">
+<h2 class="font-headline-sm text-headline-sm text-white tracking-tight truncate">Vikram Singh</h2>
+<!-- Verification Seal Badge -->
+<div class="flex items-center justify-center w-4 h-4 rounded-full bg-white text-black flex-shrink-0 shadow-xs" title="Verified Specialist">
+<svg class="w-2.5 h-2.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24">
+<path d="M4.5 12.75l6 6 9-13.5" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</div>
+</div>
+<span class="font-body-sm text-body-sm text-[#8e9192] truncate">Bespoke Carpentry &amp; Furniture Repair</span>
+</div>
+</div>
+<!-- Status Pill: Next Slot -->
+<span class="px-space-sm py-0.5 rounded-full bg-[#201f1f] text-[#c4c7c8] border border-[#2a2a2a] font-label-sm text-[10px] uppercase tracking-wider flex-shrink-0 font-medium">
+          NEXT SLOT: TOMORROW
+        </span>
+</div>
+<!-- Metrics Row -->
+<div class="grid grid-cols-3 gap-2 py-space-sm bg-[#131313] border border-[#2a2a2a] rounded-lg p-2">
+<div class="flex flex-col items-center justify-center">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-[#8e9192]">SCORE</span>
+<div class="flex items-center gap-1 mt-0.5">
+<svg class="w-3.5 h-3.5 text-white" fill="currentColor" viewBox="0 0 20 20">
+<path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+</svg>
+<span class="font-mono-metric text-mono-metric text-white">5.00</span>
+<span class="font-body-sm text-[11px] text-[#8e9192]">(124)</span>
+</div>
+</div>
+<div class="flex flex-col items-center justify-center">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-[#8e9192]">STANDARD</span>
+<span class="font-mono-metric text-mono-metric text-white mt-0.5">₹450 / hr</span>
+</div>
+<div class="flex flex-col items-center justify-center">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-[#8e9192]">RADIUS</span>
+<span class="font-mono-metric text-mono-metric text-white mt-0.5">3.1 km</span>
+</div>
+</div>
+<!-- Action Button -->
+<button class="w-full h-11 rounded-lg bg-white text-black font-label-md text-label-md tracking-wider uppercase flex items-center justify-center gap-space-xs hover:bg-neutral-200 active:scale-[0.99] transition-all shadow-sm" type="button">
+<span class="" onclick="location.hash='#bookings'">REQUEST SERVICE</span>
+<svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+<path d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</button>
+</div>
+</div> <!-- end specialists-list -->
+</div>
+</div>
+</main>
+  </div>
+
+  <!-- Screen 5: Bookings Screen -->
+  <div id="screen-bookings" class="screen hidden">
+<header class="fixed top-0 w-full z-50 pt-safe bg-[#131313]/90 backdrop-blur-xl border-b border-neutral-800 shadow-sm"><div class="h-16 px-gutter-mobile flex items-center justify-between gap-space-sm"><div class="flex items-center gap-2 min-w-0"><div class="w-9 h-9 flex items-center justify-center"><img alt="Mistri Bhai Emblem" class="h-8 w-8 object-contain filter invert mix-blend-screen" src="https://lh3.googleusercontent.com/aida/AEtjO1WgfMUJlYYxA6i0b6vJWRDhH9qWfO3OZUIj2_LTGP4hZqDFP12Jn-NqkVPA1xXBm35_Jr_G_eoaANMYCspwO0p51evhZBOnYqINt-TCKL6kFfdya5x3AqeuL6077V5kidElfwtX7sCI_0Ed7QFXrvVciYo0wIidJujTy7fhJv2h7rjk6LLL_cWaB6DOUKSPdGYOTf2_KmOP6l2qkb8gnpCtopx0dJs6w3X8j1Uj2TY"></div><span class="font-bold text-lg tracking-tight text-white font-headline-sm">Mistri Bhai</span></div><div class="flex items-center gap-space-sm flex-shrink-0"><button aria-label="Profile" onclick="location.hash='#profile'" class="w-9 h-9 rounded-full cursor-pointer bg-[#1c1b1b] border border-neutral-800 text-white flex items-center justify-center flex-shrink-0 hover:bg-neutral-800 active:scale-95 transition-all"><span class="material-symbols-outlined text-[19px] text-[#e5e2e1]">person</span></button></div></div></header><main class="flex-1 w-full bg-[#131313] pt-16 pb-24"><div class="flex flex-col w-full px-gutter-mobile space-y-space-md pt-3">
+<!-- Micro-interaction / Toast notification layer -->
+<div onclick="toggleMapModal(true)" class="cursor-pointer fixed top-20 left-4 right-4 z-50 transform -translate-y-28 opacity-0 transition-all duration-300 flex items-center justify-between p-space-md bg-neutral-900 text-white shadow-xl rounded-xl border border-neutral-800" id="live-toast">
+<div class="flex items-center gap-space-sm min-w-0">
+<span class="w-2 h-2 rounded-full bg-white animate-ping"></span>
+<span class="font-body-sm text-body-sm truncate" id="toast-message">Rajesh Sharma is 1.8 km away</span>
+</div>
+<span class="font-label-sm text-label-sm text-neutral-400 font-mono uppercase tracking-wider">LIVE</span>
+</div>
+<!-- Location Indicator Bar -->
+<div class="w-full bg-[#1c1b1b] border border-neutral-800 rounded-xl p-space-sm flex items-center justify-between shadow-sm"><div class="flex items-center gap-space-xs min-w-0"><svg class="w-4 h-4 text-neutral-400 flex-shrink-0" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><path d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" stroke-linecap="round" stroke-linejoin="round"></path><path d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="font-label-sm text-label-sm uppercase tracking-wider text-neutral-400 flex-shrink-0">LOCATION:</span><span class="font-label-sm text-label-sm text-white font-medium truncate"><span class="current-location-text">Indiranagar, Bengaluru</span></span></div><button onclick="appModals.openLocationModal()" class="font-label-sm text-label-sm text-neutral-300 hover:text-white transition-colors flex items-center gap-1 uppercase tracking-wider flex-shrink-0 focus:outline-none font-medium cursor-pointer" type="button"><span class="">CHANGE</span><svg class="w-3.5 h-3.5 text-neutral-400" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><path d="M8.25 4.5l7.5 7.5-7.5 7.5" stroke-linecap="round" stroke-linejoin="round"></path></svg></button></div>
+<!-- Screen Header Module -->
+<div class="flex items-baseline justify-between pt-space-xs"><div class=""><h1 class="font-headline-xl-mobile text-headline-xl-mobile text-white tracking-tight font-semibold">My Bookings</h1><p class="font-body-sm text-body-sm text-neutral-400 mt-0.5">Verified ateliers &amp; scheduled visits</p></div><div class="flex items-center gap-1.5 px-3 py-1 bg-white text-black rounded-full shadow-sm"><span class="w-1.5 h-1.5 rounded-full bg-black animate-pulse"></span><span class="font-label-sm text-label-sm text-black font-semibold tracking-wide">2 ACTIVE</span></div></div>
+<!-- Segmented Filter Control -->
+<div class="w-full bg-[#1c1b1b] p-1 rounded-xl flex items-center gap-1 border border-neutral-800" role="tablist"><button aria-selected="true" class="flex-1 py-2 text-center rounded-lg bg-white text-neutral-900 shadow-sm font-label-md text-label-md font-semibold transition-all" id="tab-active" onclick="switchFilter('active')" role="tab">Active (2)</button><button aria-selected="false" class="flex-1 py-2 text-center rounded-lg bg-transparent text-neutral-400 hover:text-white font-label-md text-label-md transition-all font-medium" id="tab-completed" onclick="switchFilter('completed')" role="tab">Completed (14)</button><button aria-selected="false" class="flex-1 py-2 text-center rounded-lg bg-transparent text-neutral-400 hover:text-white font-label-md text-label-md transition-all font-medium" id="tab-cancelled" onclick="switchFilter('cancelled')" role="tab">Cancelled (1)</button></div>
+<!-- Main Active Content Feed -->
+<div class="space-y-space-md" id="active-group"><div class="w-full bg-[#1c1b1b] rounded-xl p-space-md border border-neutral-800 shadow-sm space-y-space-md transition-all duration-200 hover:border-neutral-700"><div class="flex items-center justify-between"><div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[#201f1f] border border-neutral-700"><span class="w-1.5 h-1.5 rounded-full bg-neutral-400"></span><span class="font-label-sm text-label-sm text-white tracking-widest font-semibold">CONFIRMED • TOMORROW</span></div><span class="font-mono-metric text-mono-metric text-neutral-400 font-mono">#MN-8819</span></div><div><div class="font-label-sm text-label-sm text-neutral-400 uppercase tracking-wider mb-0.5">House Care Atelier</div><h2 class="font-headline-sm text-headline-sm text-white tracking-tight leading-snug">Deep Kitchen Sanitization &amp; Mopping</h2></div><div class="bg-[#201f1f] border border-neutral-800 p-space-sm rounded-lg flex items-center justify-between"><div class="flex items-center gap-space-sm min-w-0"><div class="relative w-11 h-11 rounded-lg overflow-hidden flex-shrink-0 bg-neutral-800 border border-neutral-700"><img class="w-full h-full object-cover" data-alt="Professional studio portrait of Sunita Devi" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBGefPmbcjGyB1U3gMibLc4G1IOn9_T1mLVdLnv7r9z_S57dPBnVKm5S2lscrssLw8SID-Df7cDk844eqgzH0H2cALKPk_QJbFs4PO4S1S_CoZqY8RVOz_WVHiv0BPeN16sMzPgSmUJs7sIuV2i7argmVzXHyWKg-P5WAKma-TqzAcD5aW_PpRCFTjOLep7_e15B-preO2jO6HYs08-OPx6FKmdMGcNa53WgIRc9lg"></div><div class="min-w-0"><div class="flex items-center gap-1.5"><span class="font-title-md text-title-md text-white font-medium truncate">Sunita Devi</span><svg class="w-4 h-4 text-white flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path clip-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" fill-rule="evenodd"></path></svg></div><div class="flex items-center gap-2 mt-0.5 text-neutral-400"><span class="font-body-sm text-body-sm truncate">House Help Specialist</span><span class="text-xs">•</span><span class="font-label-sm text-label-sm text-white font-medium flex items-center gap-0.5">★ 4.95</span></div></div></div><div class="text-right flex-shrink-0"><span class="font-label-sm text-label-sm text-neutral-400 uppercase block">Est. Cost</span><span class="font-mono-metric text-mono-metric text-white font-bold">₹500</span></div></div><div class="space-y-space-xs text-neutral-300 pt-space-xs"><div class="flex items-start gap-2.5"><svg class="w-4 h-4 text-neutral-400 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><path d="M6.75 3v2.25M17.25 3v2.253M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5" stroke-linecap="round" stroke-linejoin="round"></path></svg><div class="flex-1 font-body-sm text-body-sm text-white">Tomorrow, 09:00 AM – 11:00 AM</div></div><div class="flex items-center justify-between pt-1 border-t border-neutral-800"><span class="font-label-sm text-label-sm uppercase tracking-wider text-neutral-400">Billing Calculation</span><span class="font-mono-metric text-mono-metric text-neutral-400">2 hrs @ ₹250/hr</span></div></div><div class="grid grid-cols-3 gap-2 pt-space-xs"><button class="h-10 rounded-lg bg-[#201f1f] text-white hover:bg-neutral-800 border border-neutral-800 font-label-md text-label-md font-medium transition-all flex items-center justify-center" onclick="appModals.openRescheduleModal('MN-8819')">Reschedule</button><button class="h-10 rounded-lg bg-[#201f1f] text-white hover:bg-neutral-800 border border-neutral-800 font-label-md text-label-md font-medium transition-all flex items-center justify-center" onclick="appModals.openBookingDetails('MN-8819')">Details</button><button class="h-10 rounded-lg bg-[#131313] text-neutral-400 hover:text-white border border-neutral-800 font-label-md text-label-md font-medium transition-all flex items-center justify-center" onclick="appModals.openCancelModal('MN-8819')">Cancel</button></div></div></div>
+<!-- Past / Completed Section -->
+<div class="pt-space-sm space-y-space-sm"><div class="flex items-center justify-between"><h2 class="font-title-md text-title-md text-white font-semibold tracking-tight">Recent History</h2><button class="font-label-sm text-label-sm text-neutral-400 hover:text-white uppercase tracking-wider font-semibold transition-colors" onclick="switchFilter('completed')">View All (14)</button></div><div class="w-full bg-[#1c1b1b] border border-neutral-800 rounded-xl p-space-md space-y-space-sm shadow-sm"><div class="flex items-center justify-between"><span class="font-label-sm text-label-sm text-neutral-400 uppercase tracking-wider">Completed • 14 Oct</span><div class="flex items-center text-white text-xs gap-0.5 font-label-sm"><span class="text-white">★★★★★</span><span class="text-neutral-400 ml-1 font-semibold">5.0</span></div></div><div><h3 class="font-title-md text-title-md text-white font-medium">Wooden Door Latch &amp; Hinge Alignment</h3><p class="font-body-sm text-body-sm text-neutral-400 mt-0.5">Vikram Singh • Master Carpenter</p></div><div class="flex items-center justify-between pt-1 border-t border-neutral-800"><span class="font-mono-metric text-mono-metric text-white font-bold">Paid ₹450</span><span class="font-label-sm text-label-sm text-neutral-400 font-medium">UPI / GPay Verified</span></div><div class="grid grid-cols-2 gap-2 pt-space-xs"><button class="h-10 rounded-lg bg-white text-black hover:bg-neutral-200 font-label-md text-label-md font-semibold transition-all flex items-center justify-center gap-1.5 shadow-sm" onclick="appModals.openBookService('vikram')"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><path d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0l3.181 3.183a8.25 8.25 0 0013.803-3.7M4.031 9.865a8.25 8.25 0 0113.803-3.7l3.181 3.182m0-4.991v4.99" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="">Book Again</span></button><button class="h-10 rounded-lg bg-[#201f1f] border border-neutral-800 text-neutral-300 hover:text-white hover:bg-neutral-800 font-label-md text-label-md font-medium transition-all flex items-center justify-center gap-1.5 shadow-xs" onclick="appState.downloadInvoice('MN-7742')"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><path d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5M16.5 12L12 16.5m0 0L7.5 12m4.5 4.5V3" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="">Invoice (PDF)</span></button></div></div></div>
+<!-- Bengaluru Guild Help Support Callout -->
+
+<!-- Live Specialist Tracking Modal -->
+<div class="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm hidden flex-col justify-end p-4" id="map-modal">
+<div class="w-full bg-[#1c1b1b] rounded-2xl p-space-md space-y-space-md shadow-2xl border border-neutral-800"><div class="flex items-center justify-between"><div><span class="font-label-sm text-label-sm text-neutral-400 uppercase tracking-widest font-semibold">LIVE TRANSIT</span><h2 class="font-headline-sm text-headline-sm text-white font-semibold">Rajesh Sharma • En Route</h2></div><button class="w-8 h-8 rounded-lg bg-[#2a2a2a] flex items-center justify-center text-neutral-400 hover:text-white" onclick="toggleMapModal(false)"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><path d="M6 18L18 6M6 6l12 12" stroke-linecap="round" stroke-linejoin="round"></path></svg></button></div><div class="w-full h-48 rounded-xl bg-neutral-900 relative overflow-hidden bg-cover bg-center border border-neutral-800" data-location="<span class="current-location-text">Indiranagar, Bengaluru</span>, India" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDsInhgYlbsXIoVFZoaYSnUlZwkCGoEJeO0dYG-_pnwuTS_xIryN7nf25riYJBLtQVssW22hxDcU86hkJi_agERR-N9YfL2VB-3hvO_UOpdeKizMGE18XOmP2QSyK1JRZ6KHll6eaCU4oNIlb4P-7q9koit10DOyvQ7O5CPv60PNtB7dIrcAQvpyudad-NUGNIcAX4SdZHw6bfVFLSBxznGQaYB-Uz2_7yv52J1hLE')"><div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent"></div><div class="absolute bottom-3 left-3 right-3 flex items-center justify-between p-2.5 rounded-lg bg-[#131313]/90 backdrop-blur-md shadow-md border border-neutral-800"><div class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-white animate-ping"></span><span class="font-label-md text-label-md text-white font-semibold">100 Feet Rd &gt; 12th Main</span></div><span class="font-mono-metric text-mono-metric text-white font-bold">12 mins away</span></div></div><div class="flex gap-2"><button class="flex-1 h-11 rounded-lg bg-white text-black font-label-md text-label-md font-semibold flex items-center justify-center gap-2 hover:bg-neutral-200 shadow-sm" onclick="handleSpecialistContact('Call initiated with Rajesh Sharma')"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><path d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="">Call Rajesh</span></button><button class="px-5 h-11 rounded-lg bg-[#201f1f] hover:bg-neutral-800 border border-neutral-700 text-white font-label-md text-label-md font-medium" onclick="toggleMapModal(false)">Dismiss</button></div></div>
+</div>
+</div>
+<script>
+  // Ensure the App Shell "Bookings" tab is highlighted
+  
+
+  // Segment Filter Tab Toggle with micro feedback
+  function switchFilter(type) {
+    const activeBtn = document.getElementById('tab-active');
+    const compBtn = document.getElementById('tab-completed');
+    const cancelBtn = document.getElementById('tab-cancelled');
+    const activeGroup = document.getElementById('active-group');
+
+    // Reset styles
+    [activeBtn, compBtn, cancelBtn].forEach(btn => {
+      btn.className = "flex-1 py-2 text-center rounded-lg bg-transparent text-neutral-600 hover:text-neutral-900 font-label-md text-label-md transition-all font-medium";
+      btn.setAttribute('aria-selected', 'false');
+    });
+
+    if (type === 'active') {
+      activeBtn.className = "flex-1 py-2 text-center rounded-lg bg-white text-neutral-900 shadow-sm font-label-md text-label-md font-semibold transition-all border border-black/5";
+      activeBtn.setAttribute('aria-selected', 'true');
+      activeGroup.style.display = 'block';
+      showToast('Showing 2 Active bookings');
+    } else if (type === 'completed') {
+      compBtn.className = "flex-1 py-2 text-center rounded-lg bg-white text-neutral-900 shadow-sm font-label-md text-label-md font-semibold transition-all border border-black/5";
+      compBtn.setAttribute('aria-selected', 'true');
+      showToast('Viewing 14 Completed records');
+    } else if (type === 'cancelled') {
+      cancelBtn.className = "flex-1 py-2 text-center rounded-lg bg-white text-neutral-900 shadow-sm font-label-md text-label-md font-semibold transition-all border border-black/5";
+      cancelBtn.setAttribute('aria-selected', 'true');
+      showToast('1 Cancelled booking on file');
+    }
+  }
+
+  // Toast feedback micro-interaction
+  function showToast(message) {
+    const toast = document.getElementById('live-toast');
+    const msgEl = document.getElementById('toast-message');
+    msgEl.textContent = message;
+    toast.classList.remove('opacity-0', '-translate-y-28');
+    toast.classList.add('opacity-100', 'translate-y-0');
+    setTimeout(() => {
+      toast.classList.remove('opacity-100', 'translate-y-0');
+      toast.classList.add('opacity-0', '-translate-y-28');
+    }, 2800);
+  }
+
+  function handleSpecialistContact(msg) {
+    showToast(msg);
+  }
+
+  function handleBookingAction(msg) {
+    showToast(msg);
+  }
+
+  function toggleMapModal(show) {
+    const modal = document.getElementById('map-modal');
+    if (show) {
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    } else {
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+  }
+</script></main>
+  </div>
+
+  <!-- Screen 6: Profile Screen -->
+  <div id="screen-profile" class="screen hidden">
+<header class="fixed top-0 w-full z-50 pt-safe bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-gutter-mobile flex items-center justify-between"><div class="flex items-center gap-space-sm"><img alt="Clean vector graphic emblem isolated on white background. Remove all text completely, including 'MISTRI BHAI' and 'Local Home Services'. Keep strictly and only the house roof outline with the wrench inside forming the letter monogram icon. Pure black symbol on pure white background, sharp vector edges, centered, no text, no words, no letters beneath or around it." class="h-8 w-auto object-contain invert brightness-200" src="https://lh3.googleusercontent.com/aida/AEtjO1WgfMUJlYYxA6i0b6vJWRDhH9qWfO3OZUIj2_LTGP4hZqDFP12Jn-NqkVPA1xXBm35_Jr_G_eoaANMYCspwO0p51evhZBOnYqINt-TCKL6kFfdya5x3AqeuL6077V5kidElfwtX7sCI_0Ed7QFXrvVciYo0wIidJujTy7fhJv2h7rjk6LLL_cWaB6DOUKSPdGYOTf2_KmOP6l2qkb8gnpCtopx0dJs6w3X8j1Uj2TY"><div class="flex flex-col"><span class="font-title-md text-title-md text-primary tracking-tight leading-none">Mistri Bhai</span><span class="font-label-sm text-label-sm text-outline tracking-widest uppercase mt-0.5">Settings</span></div></div><div class="flex items-center gap-space-sm"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex-1 w-full bg-surface pt-16 pb-20"><div class="flex flex-col w-full px-gutter-mobile space-y-space-lg pb-space-xl">
+<!-- Top Navigation & Context Title -->
+<div class="flex items-center justify-between pt-space-sm">
+<div class="flex items-center gap-space-sm">
+<button aria-label="Go back" onclick="history.back()" class="w-10 h-10 rounded-full cursor-pointer bg-surface-container-high flex items-center justify-center text-on-surface hover:bg-surface-variant active:scale-95 transition-all" type="button">
+<span class="material-symbols-outlined text-[20px]">arrow_back</span>
+</button>
+<div class="flex flex-col">
+<h1 class="font-headline-sm text-headline-sm text-primary leading-tight">Customer Profile</h1>
+
+</div>
+</div>
+
+</div>
+<!-- Hero Profile Identity Card -->
+<div class="bg-surface-container-low rounded-xl p-space-lg flex flex-col items-center text-center shadow-md relative overflow-hidden">
+<!-- Subtle high-contrast aura -->
+<div class="absolute -top-12 -right-12 w-36 h-36 bg-surface-container-highest rounded-full blur-2xl pointer-events-none opacity-40"></div>
+<!-- Avatar with Verified Seal -->
+<div class="relative mb-space-md">
+<div class="w-24 h-24 rounded-full bg-surface-container-highest flex items-center justify-center text-primary font-headline-xl-mobile tracking-tighter shadow-xl">
+<span class="">AS</span>
+</div>
+<div class="absolute bottom-0 right-0 w-7 h-7 rounded-full bg-primary text-on-primary flex items-center justify-center shadow-lg" title="Verified Customer">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+</div>
+<!-- Name & Badges -->
+<h2 class="font-headline-md text-headline-md text-primary tracking-tight mb-1">Arjun Sharma</h2>
+<div class="flex flex-wrap items-center justify-center gap-space-xs mb-space-sm">
+
+
+</div>
+<p class="font-body-sm text-body-sm text-outline flex items-center justify-center gap-1">
+<span class="material-symbols-outlined text-[15px]">calendar_today</span>
+      Joined March 2023 • <span class="current-location-text">Indiranagar, Bengaluru</span>
+    </p>
+<!-- Zero-Fee Community Banner -->
+
+</div>
+<!-- Performance & Activity Stats Bar -->
+<div class="grid grid-cols-3 gap-space-xs">
+<div class="bg-surface-container-low rounded-lg p-space-sm text-center flex flex-col items-center justify-center">
+<span class="font-headline-md text-headline-md text-primary font-semibold tracking-tight">14</span>
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider mt-0.5">Services</span>
+</div>
+<div class="bg-surface-container-low rounded-lg p-space-sm text-center flex flex-col items-center justify-center">
+<div class="flex items-center justify-center gap-0.5 text-primary">
+<span class="font-headline-md text-headline-md font-semibold tracking-tight">4.9</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider mt-0.5">Mistri Rating</span>
+</div>
+<div class="bg-surface-container-low rounded-lg p-space-sm text-center flex flex-col items-center justify-center">
+<span class="font-headline-md text-headline-md text-primary font-semibold tracking-tight">₹0</span>
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider mt-0.5">App Charges</span>
+</div>
+</div>
+<!-- Contact & Verification Section -->
+<div class="bg-surface-container-low rounded-xl p-space-md space-y-space-md">
+<div class="flex items-center justify-between">
+<span class="font-title-md text-title-md text-primary font-medium tracking-tight">Contact &amp; Credentials</span>
+<span class="material-symbols-outlined text-outline text-[18px]">lock</span>
+</div>
+<!-- Phone Number Row -->
+<div class="bg-surface-container rounded-lg p-space-sm flex items-center justify-between">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-8 h-8 rounded-full bg-surface-container-high flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[18px]">call</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm text-outline uppercase">Mobile Number</span>
+<span class="font-body-md text-body-md text-primary truncate">+91 98765 43210</span>
+</div>
+</div>
+<div class="flex items-center gap-1 bg-surface-container-high px-2 py-1 rounded text-primary text-[11px] font-label-sm shrink-0">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+<span class="">OTP Verified</span>
+</div>
+</div>
+<!-- Email Address Row -->
+<div class="bg-surface-container rounded-lg p-space-sm flex items-center justify-between">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-8 h-8 rounded-full bg-surface-container-high flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[18px]">mail</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm text-outline uppercase">Email Address</span>
+<span class="font-body-md text-body-md text-primary truncate">arjun.sharma@example.com</span>
+</div>
+</div>
+<div class="flex items-center gap-1 bg-surface-container-high px-2 py-1 rounded text-primary text-[11px] font-label-sm shrink-0">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+<span class="">Confirmed</span>
+</div>
+</div>
+<!-- Communication Dispatch Mode -->
+
+</div>
+<!-- Saved Addresses -->
+<div class="bg-surface-container-low rounded-xl p-space-md space-y-space-md">
+<div class="flex items-center justify-between">
+<div>
+<h3 class="font-title-md text-title-md text-primary font-medium tracking-tight">Saved Addresses</h3>
+<p class="font-body-sm text-body-sm text-outline">Dispatch destinations for technicians</p>
+</div>
+<button onclick="appModals.openAddAddressModal()" class="flex items-center gap-1 font-label-md text-label-md text-primary hover:text-outline transition-colors py-1 px-2 rounded bg-surface-container-high cursor-pointer" type="button">
+<span class="material-symbols-outlined text-[16px]">add</span>
+<span class="">Add</span>
+</button>
+</div>
+<!-- Home Address Item -->
+<div class="bg-surface-container rounded-lg p-space-sm flex items-start justify-between gap-space-sm">
+<div class="flex items-start gap-space-sm">
+<div class="w-8 h-8 rounded-full bg-surface-container-high flex items-center justify-center text-primary shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[18px]">home</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="font-title-md text-title-md text-primary font-medium">Home</span>
+<span class="font-label-sm text-label-sm uppercase tracking-widest bg-primary text-on-primary px-1.5 py-0.2 rounded text-[10px] font-semibold">Primary</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5 leading-snug">#402, Lotus Orchid, 12th Main, Indiranagar</p>
+<span class="font-mono-metric text-mono-metric text-outline text-[12px] mt-1">Bengaluru, KA • 560038</span>
+</div>
+</div>
+<button aria-label="Edit address" onclick="appModals.openAddressOptions()" class="text-outline hover:text-primary transition-colors p-1 cursor-pointer" type="button">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+<!-- Work Address Item -->
+
+</div>
+<!-- Service Preferences -->
+
+<!-- Profile Action Center -->
+<div class="space-y-space-sm pt-space-xs">
+<!-- Primary Edit Button -->
+<button onclick="appModals.openEditProfileModal()" class="w-full h-11 bg-primary text-on-primary rounded font-label-md text-label-md font-medium tracking-wide flex items-center justify-center gap-2 hover:bg-surface-bright active:scale-[0.99] transition-all shadow-md cursor-pointer" type="button">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+<span class="">Edit Profile</span>
+</button>
+<!-- Share Community App Button -->
+
+<!-- Destructive Action -->
+<div class="pt-space-sm flex justify-center">
+
+</div>
+</div>
+<!-- Minimal Brand Footnote -->
+<div class="text-center pt-space-xs pb-space-sm">
+<p class="font-label-sm text-label-sm text-outline opacity-60">Mistri Bhai v3.4.1 • Open Free Service Network</p>
+</div>
+</div></main>
+  </div>
+
+  <!-- Screen 7: Settings Screen -->
+  <div id="screen-settings" class="screen hidden">
+<header class="fixed top-0 w-full z-50 pt-safe bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-gutter-mobile flex items-center justify-between"><div class="flex items-center gap-space-sm"><img alt="Clean vector graphic emblem isolated on white background. Remove all text completely, including 'MISTRI BHAI' and 'Local Home Services'. Keep strictly and only the house roof outline with the wrench inside forming the letter monogram icon. Pure black symbol on pure white background, sharp vector edges, centered, no text, no words, no letters beneath or around it." class="h-8 w-auto object-contain invert brightness-200" src="https://lh3.googleusercontent.com/aida/AEtjO1WgfMUJlYYxA6i0b6vJWRDhH9qWfO3OZUIj2_LTGP4hZqDFP12Jn-NqkVPA1xXBm35_Jr_G_eoaANMYCspwO0p51evhZBOnYqINt-TCKL6kFfdya5x3AqeuL6077V5kidElfwtX7sCI_0Ed7QFXrvVciYo0wIidJujTy7fhJv2h7rjk6LLL_cWaB6DOUKSPdGYOTf2_KmOP6l2qkb8gnpCtopx0dJs6w3X8j1Uj2TY"><div class="flex flex-col"><span class="font-title-md text-title-md text-primary tracking-tight leading-none">Mistri Bhai</span><span class="font-label-sm text-label-sm text-outline tracking-widest uppercase mt-0.5">Settings</span></div></div><div class="flex items-center gap-space-sm"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex-1 w-full bg-surface pt-16 pb-20"><div class="flex flex-col w-full text-on-surface">
+<!-- Dynamic active tab highlighting for App Shell nav -->
+<script>
+    (function() {
+      
+  </script>
+<!-- 1. Top Location Bar -->
+<div class="w-full bg-surface-container-lowest px-margin-mobile py-space-sm flex items-center justify-between">
+<div class="flex items-center gap-space-xs min-w-0">
+<span class="material-symbols-outlined text-[16px] text-outline flex-shrink-0">near_me</span>
+<div class="flex items-center gap-1.5 truncate">
+<span class="font-label-sm text-label-sm text-outline tracking-wider uppercase font-semibold">Location:</span>
+<span class="font-body-sm text-body-sm text-primary font-medium truncate"><span class="current-location-text">Indiranagar, Bengaluru</span></span>
+</div>
+</div>
+<button onclick="appModals.openLocationModal()" class="flex-shrink-0 ml-space-sm px-2.5 py-1 bg-surface-container-low hover:bg-surface-container rounded transition-colors flex items-center gap-1 cursor-pointer" type="button">
+<span class="font-label-sm text-label-sm text-on-surface font-semibold tracking-wider">CHANGE</span>
+<span class="material-symbols-outlined text-[13px] text-on-surface">chevron_right</span>
+</button>
+</div>
+<div class="px-margin-mobile py-space-md flex flex-col gap-space-md">
+<!-- 2. User Profile Summary Card -->
+<div class="w-full bg-surface-container-low rounded-xl p-space-md flex flex-col gap-space-md relative overflow-hidden">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-center gap-space-md min-w-0">
+<!-- Monogram Avatar with Verified Badge -->
+<div class="relative flex-shrink-0">
+<div class="w-14 h-14 rounded-full bg-surface-container-highest flex items-center justify-center text-primary font-title-md text-title-md tracking-wider font-semibold">
+              AS
+            </div>
+<div class="absolute -bottom-1 -right-1 w-5 h-5 rounded-full bg-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-surface text-[13px] font-bold">verified</span>
+</div>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1.5">
+<h2 class="font-title-md text-title-md text-primary font-semibold truncate">Arjun Sharma</h2>
+</div>
+<p class="font-body-sm text-body-sm text-outline truncate mt-0.5">Customer Account • +91 98765 43210 • arjun.s@example.com</p>
+<!-- Tier Badge -->
+
+</div>
+</div>
+</div>
+<div class="pt-space-xs flex items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-xs text-outline">
+<span class="material-symbols-outlined text-[15px]">verified_user</span>
+<span class="font-label-sm text-label-sm">KYC Verified &amp; Protected</span>
+</div>
+<button class="px-3 py-1.5 bg-surface-container hover:bg-surface-container-high text-on-surface rounded-full font-label-md text-label-md tracking-wide transition-colors cursor-pointer" type="button" onclick="location.hash='#profile'">
+          Edit Profile
+        </button>
+</div>
+</div>
+<!-- 3. Account & Addresses Section -->
+<div class="flex flex-col gap-1.5">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-widest px-1">Account &amp; Addresses</span>
+<div class="w-full bg-surface-container-low rounded-xl overflow-hidden flex flex-col">
+<!-- Saved Addresses -->
+<a class="p-space-md flex items-center justify-between hover:bg-surface-container transition-colors cursor-pointer" onclick="location.hash='#profile'" href="javascript:void(0)">
+<div class="flex items-center gap-space-md min-w-0">
+<div class="w-9 h-9 rounded-lg bg-surface-container flex items-center justify-center text-primary flex-shrink-0">
+<span class="material-symbols-outlined text-[20px]">location_on</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-title-md text-title-md text-primary truncate">Saved Addresses</span>
+<span class="font-body-sm text-body-sm text-outline truncate">Home, Work • Indiranagar 12th Main, Bengaluru</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-[20px] text-outline flex-shrink-0 ml-space-sm">chevron_right</span>
+</a>
+
+<!-- Payment Methods & UPI -->
+
+</div>
+</div>
+<!-- 4. App Preferences & Regional Settings -->
+<div class="flex flex-col gap-1.5">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-widest px-1">Preferences &amp; Regional</span>
+<div class="w-full bg-surface-container-low rounded-xl overflow-hidden flex flex-col">
+<!-- App Language -->
+<div onclick="appModals.openLanguageModal()" class="p-space-md flex items-center justify-between hover:bg-surface-container transition-colors cursor-pointer">
+<div class="flex items-center gap-space-md min-w-0">
+<div class="w-9 h-9 rounded-lg bg-surface-container flex items-center justify-center text-primary flex-shrink-0">
+<span class="material-symbols-outlined text-[20px]">translate</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-title-md text-title-md text-primary truncate">App Language</span>
+<span class="font-body-sm text-body-sm text-outline truncate">English (Change to हिन्दी / ಕನ್ನಡ)</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-[20px] text-outline flex-shrink-0 ml-space-sm">chevron_right</span>
+</div>
+<div class="h-[1px] bg-surface-container-high mx-space-md"></div>
+<!-- Notifications & Job Alerts -->
+<div onclick="appState.toggleNotifications()" class="p-space-md flex items-center justify-between hover:bg-surface-container transition-colors cursor-pointer">
+<div class="flex items-center gap-space-md min-w-0">
+<div class="w-9 h-9 rounded-lg bg-surface-container flex items-center justify-center text-primary flex-shrink-0">
+<span class="material-symbols-outlined text-[20px]">notifications</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-title-md text-title-md text-primary truncate">Notifications &amp; Job Alerts</span>
+<span class="font-body-sm text-body-sm text-outline truncate">SMS &amp; WhatsApp updates for worker arrival</span>
+</div>
+</div>
+<div class="flex items-center gap-2 flex-shrink-0 ml-space-sm">
+<span class="font-label-sm text-label-sm text-outline">ACTIVE</span>
+<span class="material-symbols-outlined text-[20px] text-outline">chevron_right</span>
+</div>
+</div>
+<div class="h-[1px] bg-surface-container-high mx-space-md"></div>
+<!-- Dark Mode Indicator -->
+<div class="p-space-md flex items-center justify-between">
+<div class="flex items-center gap-space-md min-w-0">
+<div class="w-9 h-9 rounded-lg bg-surface-container flex items-center justify-center text-primary flex-shrink-0">
+<span class="material-symbols-outlined text-[20px]">dark_mode</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-title-md text-title-md text-primary truncate">Interface Theme</span>
+<span class="font-body-sm text-body-sm text-outline truncate">Atelier Monochrome Dark</span>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded bg-surface-container-highest font-label-sm text-label-sm text-primary uppercase tracking-wider flex-shrink-0 ml-space-sm">
+            Enabled
+          </span>
+</div>
+</div>
+</div>
+<!-- 5. Trust, Safety & Verification -->
+
+<!-- 6. Legal & Session Actions -->
+<div class="flex flex-col gap-1.5">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-widest px-1">System &amp; Privacy</span>
+<div class="w-full bg-surface-container-low rounded-xl overflow-hidden flex flex-col">
+<!-- Terms & Privacy -->
+<a class="p-space-md flex items-center justify-between hover:bg-surface-container transition-colors cursor-pointer" onclick="appModals.openTermsModal()" href="javascript:void(0)">
+<div class="flex items-center gap-space-md min-w-0">
+<div class="w-9 h-9 rounded-lg bg-surface-container flex items-center justify-center text-primary flex-shrink-0">
+<span class="material-symbols-outlined text-[20px]">policy</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-title-md text-title-md text-primary truncate">Terms of Service &amp; Privacy</span>
+<span class="font-body-sm text-body-sm text-outline truncate">User rights, arbitration, data compliance</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-[20px] text-outline flex-shrink-0 ml-space-sm">chevron_right</span>
+</a>
+<div class="h-[1px] bg-surface-container-high mx-space-md"></div>
+<!-- Version & Guild Build Info -->
+<div class="p-space-md flex items-center justify-between">
+<div class="flex items-center gap-space-md min-w-0">
+<div class="w-9 h-9 rounded-lg bg-surface-container flex items-center justify-center text-primary flex-shrink-0">
+<span class="material-symbols-outlined text-[20px]">info</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-title-md text-title-md text-primary truncate">Application Build</span>
+<span class="font-body-sm text-body-sm text-outline truncate">Version 2.4.0 (Bengaluru Guild Edition)</span>
+</div>
+</div>
+<span class="font-mono-metric text-mono-metric text-outline flex-shrink-0 ml-space-sm">v2.4.0</span>
+</div>
+</div>
+</div>
+<!-- Log Out Action Button -->
+<div class="pt-space-xs pb-space-lg flex flex-col gap-space-sm">
+<button class="w-full h-12 bg-surface-container-low hover:bg-surface-container text-primary rounded-xl font-label-md text-label-md font-semibold tracking-wide flex items-center justify-center gap-2 transition-colors" type="button">
+<span class="material-symbols-outlined text-[20px]">logout</span>
+<span class="" onclick="location.hash='#welcome'">Log Out of Mistri Bhai</span>
+</button>
+
+</div>
+</div>
+</div></main>
+  </div>
+
+  <!-- Screen 8: Worker Registration Screen -->
+  <div id="screen-register" class="screen hidden">
+<header class="fixed top-0 w-full z-50 pt-safe bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.5)]"><div class="h-16 px-gutter-mobile flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-xs min-w-0"><button aria-label="Navigate Back" class="w-11 h-11 flex items-center justify-center text-on-surface hover:text-primary transition-colors active:scale-95" onclick="history.back()"><span class="material-symbols-outlined text-[20px]">arrow_back</span></button><img alt="Monochrome Platform Logo" class="h-7 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1VnMB4MI1uop8qzm8G1Zdoo2ipJxvlQiN0alDvefgPNGqfbC5-Zn5Ry38vl1nthjHNjc0CblRZBxCVdnBLoBKk2Jm7hOtpUUVcLxZfLOwkeHwYr9gzk5wXf-QykiGTT9nyPDiCvJ4GO38OD2KKjejvrNAVJffGpaE2v-wJPuCS5QFBp2_bqWG09mf5ddooXkjOIdHakBLev1rHuG_zLCg3HYhoeXpvSeelUZ4v3s0Kt"/><h1 class="font-title-md text-title-md text-primary tracking-tight truncate ml-space-xs">Service Request Dossier</h1></div><div class="flex items-center gap-space-sm flex-shrink-0"><span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm uppercase tracking-widest"><span class="w-1.5 h-1.5 rounded-full bg-primary"></span>Live</span><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center flex-shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex-1 w-full bg-surface pt-16 pb-safe"><div class="flex flex-col w-full text-on-surface">
+<div class="w-full max-w-xl mx-auto px-margin-mobile py-space-md flex flex-col gap-space-lg">
+<!-- Screen Title & Stepper Header -->
+<header class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm tracking-widest uppercase">
+<span>Step 02 of 03</span>
+<span class="text-primary font-mono-metric">66% Complete</span>
+</div>
+<!-- Segmented Minimalist Progress Bar -->
+<div class="grid grid-cols-3 gap-1.5 w-full my-1">
+<div class="h-0.5 rounded-full bg-primary"></div>
+<div class="h-0.5 rounded-full bg-primary"></div>
+<div class="h-0.5 rounded-full bg-surface-container-highest"></div>
+</div>
+<div class="pt-space-xs">
+<h2 class="font-headline-xl-mobile text-headline-xl-mobile text-primary tracking-tight">Partner Onboarding</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">
+          Join our verified network of licensed service specialists.
+        </p>
+</div>
+</header>
+<!-- Professional Credentials Form Card -->
+<section class="bg-surface-container-lowest p-space-md rounded-xl flex flex-col gap-space-md shadow-md">
+<div class="flex items-center justify-between pb-space-xs">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">01 • Professional Details</span>
+<span class="inline-flex items-center gap-1 font-label-sm text-label-sm px-2 py-0.5 rounded-full bg-surface-container-high text-primary">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+          Required
+        </span>
+</div>
+<!-- Input 1: Entity Name -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-primary" for="entity-name">
+          Full Legal Name or Business Entity
+        </label>
+<div class="relative w-full">
+<input class="w-full h-11 bg-surface-container px-3.5 rounded-lg text-primary font-body-md text-body-md placeholder:text-outline focus:outline-none focus:bg-surface-container-high transition-colors" id="entity-name" placeholder="e.g. Masterwork Engineering Co." type="text" value="Vanguard Electric & Systems LLC"/>
+</div>
+</div>
+<!-- Input 2: Trade Specialty Selection -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-primary" for="trade-specialty">
+          Trade Specialty
+        </label>
+<div class="relative w-full">
+<select class="w-full h-11 appearance-none bg-surface-container px-3.5 pr-10 rounded-lg text-primary font-body-md text-body-md focus:outline-none focus:bg-surface-container-high transition-colors" id="trade-specialty">
+<option selected="">Electrical Engineering / Licensed Electrician</option>
+<option>Commercial HVAC Systems Architect</option>
+<option>Master Architectural Plumbing & Hydronics</option>
+<option>Structural Reinforcement & Civil Contractor</option>
+</select>
+<div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px]">expand_more</span>
+</div>
+</div>
+</div>
+<!-- Input 3: Certification ID -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-primary" for="cert-id">
+          Trade License & Certification ID
+        </label>
+<div class="relative w-full">
+<input class="w-full h-11 bg-surface-container px-3.5 rounded-lg text-primary font-mono-metric text-body-md tracking-wider uppercase placeholder:text-outline focus:outline-none focus:bg-surface-container-high transition-colors" id="cert-id" placeholder="e.g. LIC-TRADE-000000" type="text" value="LIC-EL-904821-NY"/>
+</div>
+</div>
+</section>
+<!-- Document Verification Uploads -->
+<section class="bg-surface-container-lowest p-space-md rounded-xl flex flex-col gap-space-md shadow-md">
+<div class="flex items-center justify-between pb-space-xs">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">02 • Document Verification</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">PDF, PNG, JPG (Max 25MB)</span>
+</div>
+<!-- State License Upload Container (Active state with uploaded file) -->
+<div class="flex flex-col gap-1.5">
+<span class="font-label-md text-label-md text-primary">State Trade License</span>
+<div class="p-3.5 rounded-lg bg-surface-container flex items-center justify-between transition-colors">
+<div class="flex items-center gap-3 min-w-0">
+<div class="w-10 h-10 rounded-md bg-surface-container-high flex items-center justify-center flex-shrink-0 text-primary">
+<span class="material-symbols-outlined text-[20px]">description</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-mono-metric text-body-sm text-primary truncate">license_cert_2025.pdf</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-primary inline-block"></span> Verified format • 2.4 MB
+              </span>
+</div>
+</div>
+<button aria-label="Remove document" class="p-1.5 text-on-surface-variant hover:text-primary transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">check_circle</span>
+</button>
+</div>
+</div>
+<!-- General Liability Insurance Container (Upload prompt state) -->
+<div class="flex flex-col gap-1.5">
+<span class="font-label-md text-label-md text-primary">Proof of General Liability Insurance</span>
+<div aria-label="Upload Proof of General Liability Insurance" class="group p-space-md rounded-lg bg-surface-container hover:bg-surface-container-high transition-all flex flex-col items-center justify-center gap-2 cursor-pointer text-center" id="insurance-upload-dropzone" role="button" tabindex="0" onclick="document.getElementById('real-file-upload').click()">
+<div class="w-9 h-9 rounded-full bg-surface-container-high group-hover:bg-surface-bright flex items-center justify-center text-primary transition-colors">
+<span class="material-symbols-outlined text-[20px]">cloud_upload</span>
+</div>
+<div class="flex flex-col gap-0.5">
+<span class="font-label-md text-label-md text-primary">Tap to select insurance binder certificate</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Policy must indicate minimum $1,000,000 occurrence coverage</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Platform Subscription Section -->
+<section class="bg-surface-container-lowest p-space-md rounded-xl flex flex-col gap-space-md shadow-md">
+<div class="flex items-center justify-between pb-space-xs">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">03 • Platform Access</span>
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-widest font-mono-metric">Recurring</span>
+</div>
+<!-- Featured Subscription Box -->
+<div class="relative overflow-hidden p-space-md rounded-xl bg-surface-container flex flex-col gap-space-sm">
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<div class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full bg-surface-container-high text-primary w-fit font-label-sm text-label-sm tracking-wider uppercase mb-1.5">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+              Verified Pro Membership
+            </div>
+<h3 class="font-headline-md text-headline-md text-primary tracking-tight">Active Specialist Tier</h3>
+</div>
+<div class="text-right">
+<span class="font-display-lg-mobile text-display-lg-mobile text-primary tracking-tight font-mono-metric leading-none block">$29<span class="text-headline-sm font-normal">.00</span></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Per Month</span>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface leading-snug">
+          Enables priority live listing in User Discovery, direct client dispatch requests, and admin verified badge.
+        </p>
+<div class="pt-space-xs flex flex-col gap-1.5">
+<div class="flex items-center gap-2 text-on-surface text-body-sm font-body-sm">
+<span class="material-symbols-outlined text-primary text-[16px]">verified</span>
+<span>Unlocks instant dispatch booking channels</span>
+</div>
+<div class="flex items-center gap-2 text-on-surface text-body-sm font-body-sm">
+<span class="material-symbols-outlined text-primary text-[16px]">verified</span>
+<span>Zero platform commission on first 5 monthly jobs</span>
+</div>
+</div>
+<div class="pt-2 text-on-surface-variant font-label-sm text-label-sm">
+          Billed monthly. Cancel anytime. Requires initial admin verification review before publication.
+        </div>
+</div>
+<!-- Payment Method Selector -->
+<div class="flex flex-col gap-2 pt-space-xs">
+<span class="font-label-md text-label-md text-primary">Payment Method</span>
+<!-- Radio Option 1: Saved Card -->
+<label class="payment-option p-3 rounded-lg bg-surface-container flex items-center justify-between cursor-pointer transition-colors" data-option="card-4092">
+<div class="flex items-center gap-3">
+<input checked="" class="accent-primary w-4 h-4 cursor-pointer" name="payment_method" type="radio" value="card-4092"/>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">credit_card</span>
+<span class="font-label-md text-label-md text-primary">Card ending in •••• 4092</span>
+</div>
+</div>
+<span class="font-mono-metric text-body-sm text-on-surface-variant">Exp 09/28</span>
+</label>
+<!-- Radio Option 2: Apple Pay -->
+<label class="payment-option p-3 rounded-lg bg-surface-container flex items-center justify-between cursor-pointer transition-colors" data-option="apple-pay">
+<div class="flex items-center gap-3">
+<input class="accent-primary w-4 h-4 cursor-pointer" name="payment_method" type="radio" value="apple-pay"/>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">phone_iphone</span>
+<span class="font-label-md text-label-md text-primary">Apple Pay</span>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Fast Checkout</span>
+</label>
+<!-- Radio Option 3: Add new card -->
+<label class="payment-option p-3 rounded-lg bg-surface-container flex items-center justify-between cursor-pointer transition-colors" data-option="new-card">
+<div class="flex items-center gap-3">
+<input class="accent-primary w-4 h-4 cursor-pointer" name="payment_method" type="radio" value="new-card"/>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">add_circle</span>
+<span class="font-label-md text-label-md text-primary">Credit or Debit Card</span>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">New</span>
+</label>
+</div>
+</section>
+<!-- Submission & Security Reassurance -->
+<div class="flex flex-col gap-space-sm pt-space-xs pb-space-lg">
+<button class="w-full h-12 rounded-full bg-primary text-on-primary font-title-md text-title-md hover:bg-secondary-fixed transition-all flex items-center justify-center gap-2 active:scale-[0.99] shadow-lg" id="submit-partner-btn" type="button">
+<span>Submit for Admin Verification & Pay $29/mo</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+<!-- Reassurance Security Note -->
+<div class="flex items-start gap-2.5 px-2 py-1 text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px] text-primary flex-shrink-0 mt-0.5">lock</span>
+<p class="font-body-sm text-body-sm leading-relaxed">
+          All accounts undergo strict manual background & license checks by platform administrators prior to public listing.
+        </p>
+</div>
+</div>
+</div>
+</div>
+<script>
+  (function () {
+    const paymentOptions = document.querySelectorAll('.payment-option');
+    paymentOptions.forEach(opt => {
+      opt.addEventListener('click', () => {
+        paymentOptions.forEach(o => o.classList.remove('bg-surface-container-high'));
+        opt.classList.add('bg-surface-container-high');
+        const radio = opt.querySelector('input[type="radio"]');
+        if (radio) radio.checked = true;
+      });
+    });
+
+    const dropzone = document.getElementById('insurance-upload-dropzone');
+    if (dropzone) {
+      dropzone.addEventListener('click', () => {
+        const title = dropzone.querySelector('.text-primary');
+        const desc = dropzone.querySelector('.text-on-surface-variant');
+        if (title && desc) {
+          title.textContent = 'liability_policy_cert_acord25.pdf';
+          desc.textContent = 'Uploaded successfully • Pending verification';
+          dropzone.classList.add('bg-surface-container-high');
+        }
+      });
+    }
+
+    const submitBtn = document.getElementById('submit-partner-btn');
+    if (submitBtn) {
+      submitBtn.addEventListener('click', () => {
+        submitBtn.innerHTML = `
+          <span class="material-symbols-outlined animate-spin text-[18px]">progress_activity</span>
+          <span>Encrypting & Routing to Admin Queue...</span>
+        `;
+        submitBtn.disabled = true;
+        setTimeout(() => {
+          submitBtn.innerHTML = `
+            <span class="material-symbols-outlined text-[18px]">done</span>
+            <span>Application Queued for Audit</span>
+          `;
+        }, 1200);
+      });
+    }
+  })();
+</script></main>
+  </div>
+
+  <!-- Global Unified Bottom Navigation Bar -->
+
+<nav id="app-bottom-nav" class="fixed bottom-0 w-full z-50 pb-safe bg-[#131313]/95 backdrop-blur-xl border-t border-[#2a2a2a] shadow-md transition-transform duration-200">
+  <div class="flex items-center justify-around h-16 px-gutter-mobile max-w-lg mx-auto">
+    <a href="#home" data-path="home" class="nav-tab flex flex-col items-center justify-center min-w-[44px] min-h-[44px] px-space-xs text-zinc-500 hover:text-white transition-colors group">
+      <span class="material-symbols-outlined text-[22px] transition-transform group-active:scale-95" id="nav-icon-home">home</span>
+      <span class="font-label-sm text-label-sm mt-1 tracking-wider uppercase" id="nav-label-home">Home</span>
+    </a>
+    <a href="#services" data-path="services" class="nav-tab flex flex-col items-center justify-center min-w-[44px] min-h-[44px] px-space-xs text-zinc-500 hover:text-white transition-colors group">
+      <span class="material-symbols-outlined text-[22px] transition-transform group-active:scale-95" id="nav-icon-services">grid_view</span>
+      <span class="font-label-sm text-label-sm mt-1 tracking-wider uppercase" id="nav-label-services">Services</span>
+    </a>
+    <a href="#bookings" data-path="bookings" class="nav-tab flex flex-col items-center justify-center min-w-[44px] min-h-[44px] px-space-xs text-zinc-500 hover:text-white transition-colors group">
+      <span class="material-symbols-outlined text-[22px] transition-transform group-active:scale-95" id="nav-icon-bookings">calendar_today</span>
+      <span class="font-label-sm text-label-sm mt-1 tracking-wider uppercase" id="nav-label-bookings">Bookings</span>
+    </a>
+    <a href="#settings" data-path="settings" class="nav-tab flex flex-col items-center justify-center min-w-[44px] min-h-[44px] px-space-xs text-zinc-500 hover:text-white transition-colors group">
+      <span class="material-symbols-outlined text-[22px] transition-transform group-active:scale-95" id="nav-icon-settings">settings</span>
+      <span class="font-label-sm text-label-sm mt-1 tracking-wider uppercase" id="nav-label-settings">Settings</span>
+    </a>
+  </div>
+</nav>
+
+
+  <!-- Client-Side Router -->
+
+<script src="src/js/router.js"></script>
+
+
+
+<!-- ============================================================== -->
+<!-- GLOBAL MODALS & DIALOGS (Mistri Bhai High-Contrast Atelier UI) -->
+<!-- ============================================================== -->
+
+<!-- 1. Global Toast Notification -->
+<div id="global-toast" class="fixed top-5 left-1/2 -translate-x-1/2 z-[100] transform -translate-y-24 opacity-0 transition-all duration-300 pointer-events-none w-[92%] max-w-sm flex items-center justify-between p-3.5 bg-[#18181b] text-white shadow-2xl rounded-xl border border-[#3f3f46]">
+  <div class="flex items-center gap-3 min-w-0">
+    <span class="w-2.5 h-2.5 rounded-full bg-white animate-ping flex-shrink-0"></span>
+    <span class="font-body-md text-sm truncate" id="global-toast-msg">Action confirmed</span>
+  </div>
+  <span class="font-label-sm text-[10px] text-zinc-400 font-mono uppercase tracking-widest px-2 py-0.5 rounded bg-zinc-800">ALERT</span>
+</div>
+
+<!-- 2. Location Change Modal -->
+<div id="modal-location" class="fixed inset-0 z-50 bg-black/75 backdrop-blur-md hidden flex-col justify-end sm:justify-center sm:items-center p-3 sm:p-4 transition-opacity">
+  <div class="w-full max-w-md bg-[#18181b] rounded-2xl p-space-md space-y-space-md shadow-2xl border border-[#3f3f46] animate-in fade-in zoom-in-95">
+    <div class="flex items-center justify-between border-b border-[#27272a] pb-3">
+      <div class="flex items-center gap-2">
+        <span class="material-symbols-outlined text-white text-[20px]">location_on</span>
+        <h3 class="font-title-md text-white font-semibold">Select Your Service Area</h3>
+      </div>
+      <button onclick="appModals.close('modal-location')" class="w-8 h-8 rounded-lg bg-[#27272a] hover:bg-[#3f3f46] flex items-center justify-center text-zinc-400 hover:text-white transition-colors cursor-pointer">
+        <span class="material-symbols-outlined text-[18px]">close</span>
+      </button>
     </div>
-</body>
+    
+    <div class="space-y-2 max-h-64 overflow-y-auto pr-1">
+      <button onclick="appState.setLocation('Indiranagar, Bengaluru')" class="w-full text-left p-3 rounded-lg bg-[#201f1f] hover:bg-[#2a2a2a] border border-[#27272a] hover:border-white transition-all flex items-center justify-between cursor-pointer group">
+        <div>
+          <div class="text-white font-medium text-sm">Indiranagar</div>
+          <div class="text-zinc-400 text-xs mt-0.5">East Bengaluru • Pin 560038</div>
+        </div>
+        <span class="material-symbols-outlined text-zinc-500 group-hover:text-white text-[18px]">check_circle</span>
+      </button>
+      <button onclick="appState.setLocation('Koramangala, Bengaluru')" class="w-full text-left p-3 rounded-lg bg-[#201f1f] hover:bg-[#2a2a2a] border border-[#27272a] hover:border-white transition-all flex items-center justify-between cursor-pointer group">
+        <div>
+          <div class="text-white font-medium text-sm">Koramangala</div>
+          <div class="text-zinc-400 text-xs mt-0.5">South Bengaluru • Pin 560034</div>
+        </div>
+        <span class="material-symbols-outlined text-zinc-500 group-hover:text-white text-[18px]">check_circle</span>
+      </button>
+      <button onclick="appState.setLocation('HSR Layout, Bengaluru')" class="w-full text-left p-3 rounded-lg bg-[#201f1f] hover:bg-[#2a2a2a] border border-[#27272a] hover:border-white transition-all flex items-center justify-between cursor-pointer group">
+        <div>
+          <div class="text-white font-medium text-sm">HSR Layout</div>
+          <div class="text-zinc-400 text-xs mt-0.5">Sector 1-7 • Pin 560102</div>
+        </div>
+        <span class="material-symbols-outlined text-zinc-500 group-hover:text-white text-[18px]">check_circle</span>
+      </button>
+      <button onclick="appState.setLocation('Whitefield, Bengaluru')" class="w-full text-left p-3 rounded-lg bg-[#201f1f] hover:bg-[#2a2a2a] border border-[#27272a] hover:border-white transition-all flex items-center justify-between cursor-pointer group">
+        <div>
+          <div class="text-white font-medium text-sm">Whitefield</div>
+          <div class="text-zinc-400 text-xs mt-0.5">ITPL Main Road • Pin 560066</div>
+        </div>
+        <span class="material-symbols-outlined text-zinc-500 group-hover:text-white text-[18px]">check_circle</span>
+      </button>
+      <button onclick="appState.setLocation('Jayanagar, Bengaluru')" class="w-full text-left p-3 rounded-lg bg-[#201f1f] hover:bg-[#2a2a2a] border border-[#27272a] hover:border-white transition-all flex items-center justify-between cursor-pointer group">
+        <div>
+          <div class="text-white font-medium text-sm">Jayanagar</div>
+          <div class="text-zinc-400 text-xs mt-0.5">4th Block • Pin 560011</div>
+        </div>
+        <span class="material-symbols-outlined text-zinc-500 group-hover:text-white text-[18px]">check_circle</span>
+      </button>
+    </div>
 
+    <div class="pt-2">
+      <button onclick="appState.useCurrentGPS()" class="w-full h-11 bg-white text-black font-semibold rounded-lg flex items-center justify-center gap-2 hover:bg-zinc-200 transition-all cursor-pointer">
+        <span class="material-symbols-outlined text-[18px]">my_location</span>
+        <span>Detect My Current GPS Location</span>
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- 3. Book Service / Artisan Modal -->
+<div id="modal-book-service" class="fixed inset-0 z-50 bg-black/75 backdrop-blur-md hidden flex-col justify-end sm:justify-center sm:items-center p-3 sm:p-4">
+  <div class="w-full max-w-md bg-[#18181b] rounded-2xl p-space-md space-y- space-y-4 shadow-2xl border border-[#3f3f46]">
+    <div class="flex items-center justify-between border-b border-[#27272a] pb-3">
+      <div>
+        <span class="font-label-sm text-xs text-zinc-400 uppercase tracking-widest">Instant Booking</span>
+        <h3 class="font-title-md text-white font-semibold" id="book-modal-title">Schedule Visit</h3>
+      </div>
+      <button onclick="appModals.close('modal-book-service')" class="w-8 h-8 rounded-lg bg-[#27272a] hover:bg-[#3f3f46] flex items-center justify-center text-zinc-400 hover:text-white transition-colors cursor-pointer">
+        <span class="material-symbols-outlined text-[18px]">close</span>
+      </button>
+    </div>
+
+    <div class="flex items-center gap-3 p-3 bg-[#201f1f] rounded-xl border border-[#27272a]">
+      <img id="book-modal-avatar" src="" alt="Artisan" class="w-12 h-12 rounded-lg object-cover border border-[#3f3f46]">
+      <div class="min-w-0 flex-1">
+        <div class="flex items-center justify-between">
+          <h4 id="book-modal-name" class="text-white font-semibold text-sm truncate">Artisan Name</h4>
+          <span id="book-modal-rate" class="text-white font-mono text-sm font-semibold">₹350/hr</span>
+        </div>
+        <p id="book-modal-trade" class="text-xs text-zinc-400 truncate">Trade Specialist</p>
+      </div>
+    </div>
+
+    <!-- Date & Time Slot Picker -->
+    <div class="space-y-3">
+      <div>
+        <label class="block text-xs font-semibold uppercase tracking-wider text-zinc-400 mb-1.5">Select Preferred Day</label>
+        <div class="grid grid-cols-3 gap-2">
+          <button type="button" onclick="appState.selectBookingDay(this, 'Today')" class="booking-day-btn p-2 rounded-lg border border-[#3f3f46] bg-[#201f1f] text-white text-xs font-medium text-center hover:border-white transition-all cursor-pointer">
+            <div class="font-bold">Today</div>
+            <div class="text-[10px] text-zinc-400">Slots Open</div>
+          </button>
+          <button type="button" onclick="appState.selectBookingDay(this, 'Tomorrow')" class="booking-day-btn p-2 rounded-lg border border-white bg-white text-black text-xs font-medium text-center transition-all cursor-pointer">
+            <div class="font-bold">Tomorrow</div>
+            <div class="text-[10px] text-zinc-700">Recommended</div>
+          </button>
+          <button type="button" onclick="appState.selectBookingDay(this, 'Day After')" class="booking-day-btn p-2 rounded-lg border border-[#3f3f46] bg-[#201f1f] text-white text-xs font-medium text-center hover:border-white transition-all cursor-pointer">
+            <div class="font-bold">Day After</div>
+            <div class="text-[10px] text-zinc-400">Next Slot</div>
+          </button>
+        </div>
+      </div>
+
+      <div>
+        <label class="block text-xs font-semibold uppercase tracking-wider text-zinc-400 mb-1.5">Select Time Window</label>
+        <div class="grid grid-cols-2 gap-2">
+          <button type="button" onclick="appState.selectBookingTime(this, '09:00 AM - 11:00 AM')" class="booking-time-btn p-2.5 rounded-lg border border-white bg-white text-black text-xs font-medium text-center transition-all cursor-pointer">
+            09:00 AM – 11:00 AM
+          </button>
+          <button type="button" onclick="appState.selectBookingTime(this, '02:00 PM - 04:00 PM')" class="booking-time-btn p-2.5 rounded-lg border border-[#3f3f46] bg-[#201f1f] text-white text-xs font-medium text-center hover:border-white transition-all cursor-pointer">
+            02:00 PM – 04:00 PM
+          </button>
+          <button type="button" onclick="appState.selectBookingTime(this, '04:00 PM - 06:00 PM')" class="booking-time-btn p-2.5 rounded-lg border border-[#3f3f46] bg-[#201f1f] text-white text-xs font-medium text-center hover:border-white transition-all cursor-pointer">
+            04:00 PM – 06:00 PM
+          </button>
+          <button type="button" onclick="appState.selectBookingTime(this, '06:00 PM - 08:00 PM')" class="booking-time-btn p-2.5 rounded-lg border border-[#3f3f46] bg-[#201f1f] text-white text-xs font-medium text-center hover:border-white transition-all cursor-pointer">
+            06:00 PM – 08:00 PM
+          </button>
+        </div>
+      </div>
+
+      <div>
+        <label class="block text-xs font-semibold uppercase tracking-wider text-zinc-400 mb-1">Issue Description (Optional)</label>
+        <input id="book-notes" type="text" placeholder="e.g. MCB tripping, kitchen tap leak, door hinge..." class="w-full h-10 px-3 bg-[#201f1f] border border-[#27272a] rounded-lg text-white text-sm placeholder:text-zinc-500 focus:outline-none focus:border-white">
+      </div>
+    </div>
+
+    <div class="pt-2 border-t border-[#27272a]">
+      <button id="confirm-booking-btn" onclick="appState.confirmBooking()" class="w-full h-11 bg-white text-black font-semibold rounded-lg flex items-center justify-center gap-2 hover:bg-zinc-200 transition-all cursor-pointer shadow-md">
+        <span>Confirm Direct Booking (₹0 Brokerage)</span>
+        <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- 4. Artisan Detailed Profile Modal -->
+<div id="modal-artisan-profile" class="fixed inset-0 z-50 bg-black/75 backdrop-blur-md hidden flex-col justify-end sm:justify-center sm:items-center p-3 sm:p-4">
+  <div class="w-full max-w-md bg-[#18181b] rounded-2xl p-space-md space-y-4 shadow-2xl border border-[#3f3f46]">
+    <div class="flex items-center justify-between border-b border-[#27272a] pb-3">
+      <div class="flex items-center gap-2">
+        <span class="material-symbols-outlined text-white text-[20px]">badge</span>
+        <h3 class="font-title-md text-white font-semibold">Artisan Verified Dossier</h3>
+      </div>
+      <button onclick="appModals.close('modal-artisan-profile')" class="w-8 h-8 rounded-lg bg-[#27272a] hover:bg-[#3f3f46] flex items-center justify-center text-zinc-400 hover:text-white transition-colors cursor-pointer">
+        <span class="material-symbols-outlined text-[18px]">close</span>
+      </button>
+    </div>
+
+    <div class="flex items-center gap-4">
+      <img id="artisan-view-avatar" src="" alt="Artisan" class="w-16 h-16 rounded-xl object-cover border border-[#3f3f46] shadow-md">
+      <div>
+        <div class="flex items-center gap-1.5">
+          <h4 id="artisan-view-name" class="text-white font-bold text-lg">Name</h4>
+          <span class="w-4 h-4 rounded-full bg-white text-black flex items-center justify-center text-[10px] font-bold">✓</span>
+        </div>
+        <p id="artisan-view-trade" class="text-xs text-zinc-400">Trade Specialist</p>
+        <div class="flex items-center gap-2 mt-1">
+          <span class="text-xs text-white font-semibold">★ <span id="artisan-view-rating">4.98</span></span>
+          <span class="text-zinc-600">•</span>
+          <span id="artisan-view-jobs" class="text-xs text-zinc-400">840+ Completed</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-3 gap-2 bg-[#201f1f] p-3 rounded-xl border border-[#27272a] text-center">
+      <div>
+        <div class="text-[10px] uppercase text-zinc-400 tracking-wider">Experience</div>
+        <div id="artisan-view-exp" class="text-white font-bold text-sm mt-0.5">12 Yrs</div>
+      </div>
+      <div>
+        <div class="text-[10px] uppercase text-zinc-400 tracking-wider">Standard Fee</div>
+        <div id="artisan-view-rate" class="text-white font-bold text-sm mt-0.5">₹350/hr</div>
+      </div>
+      <div>
+        <div class="text-[10px] uppercase text-zinc-400 tracking-wider">Police Verif.</div>
+        <div class="text-white font-bold text-sm mt-0.5">Cleared ✓</div>
+      </div>
+    </div>
+
+    <div class="text-xs text-zinc-300 space-y-1 bg-[#131313] p-3 rounded-lg border border-[#27272a]">
+      <div class="text-zinc-400 font-semibold uppercase text-[10px] tracking-wider mb-1">Specialties & Tools</div>
+      <p id="artisan-view-desc">Licensed master technician with complete toolkit, digital meter, and manufacturer-grade OEM spare sourcing support.</p>
+    </div>
+
+    <div class="flex gap-2 pt-2 border-t border-[#27272a]">
+      <button onclick="appModals.callCurrentArtisan()" class="flex-1 h-11 rounded-lg bg-[#201f1f] border border-[#3f3f46] text-white hover:bg-[#2a2a2a] text-xs font-semibold flex items-center justify-center gap-1.5 cursor-pointer">
+        <span class="material-symbols-outlined text-[16px]">call</span>
+        <span>Call Directly</span>
+      </button>
+      <button id="artisan-view-book-btn" onclick="" class="flex-1 h-11 rounded-lg bg-white text-black hover:bg-zinc-200 text-xs font-semibold flex items-center justify-center gap-1.5 cursor-pointer">
+        <span class="material-symbols-outlined text-[16px]">calendar_today</span>
+        <span>Book Visit</span>
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- 5. Reschedule Booking Modal -->
+<div id="modal-reschedule" class="fixed inset-0 z-50 bg-black/75 backdrop-blur-md hidden flex-col justify-end sm:justify-center sm:items-center p-3 sm:p-4">
+  <div class="w-full max-w-md bg-[#18181b] rounded-2xl p-space-md space-y-4 shadow-2xl border border-[#3f3f46]">
+    <div class="flex items-center justify-between border-b border-[#27272a] pb-3">
+      <div class="flex items-center gap-2">
+        <span class="material-symbols-outlined text-white text-[20px]">update</span>
+        <h3 class="font-title-md text-white font-semibold">Reschedule Appointment</h3>
+      </div>
+      <button onclick="appModals.close('modal-reschedule')" class="w-8 h-8 rounded-lg bg-[#27272a] hover:bg-[#3f3f46] flex items-center justify-center text-zinc-400 hover:text-white transition-colors cursor-pointer">
+        <span class="material-symbols-outlined text-[18px]">close</span>
+      </button>
+    </div>
+    <p class="text-xs text-zinc-400">Choose a new convenient time slot for <span class="text-white font-semibold" id="reschedule-booking-id">#MN-8819</span>:</p>
+    
+    <div class="grid grid-cols-2 gap-2">
+      <button type="button" onclick="appState.confirmReschedule('Tomorrow, 02:00 PM – 04:00 PM')" class="p-3 bg-[#201f1f] hover:bg-white hover:text-black text-white text-xs font-medium rounded-lg border border-[#27272a] transition-all text-left cursor-pointer">
+        <div class="font-bold">Tomorrow Afternoon</div>
+        <div class="text-[10px] opacity-75">02:00 PM – 04:00 PM</div>
+      </button>
+      <button type="button" onclick="appState.confirmReschedule('Tomorrow, 05:00 PM – 07:00 PM')" class="p-3 bg-[#201f1f] hover:bg-white hover:text-black text-white text-xs font-medium rounded-lg border border-[#27272a] transition-all text-left cursor-pointer">
+        <div class="font-bold">Tomorrow Evening</div>
+        <div class="text-[10px] opacity-75">05:00 PM – 07:00 PM</div>
+      </button>
+      <button type="button" onclick="appState.confirmReschedule('Day After, 10:00 AM – 12:00 PM')" class="p-3 bg-[#201f1f] hover:bg-white hover:text-black text-white text-xs font-medium rounded-lg border border-[#27272a] transition-all text-left cursor-pointer">
+        <div class="font-bold">Day After Morning</div>
+        <div class="text-[10px] opacity-75">10:00 AM – 12:00 PM</div>
+      </button>
+      <button type="button" onclick="appState.confirmReschedule('Day After, 03:00 PM – 05:00 PM')" class="p-3 bg-[#201f1f] hover:bg-white hover:text-black text-white text-xs font-medium rounded-lg border border-[#27272a] transition-all text-left cursor-pointer">
+        <div class="font-bold">Day After Afternoon</div>
+        <div class="text-[10px] opacity-75">03:00 PM – 05:00 PM</div>
+      </button>
+    </div>
+
+    <div class="pt-2">
+      <button onclick="appModals.close('modal-reschedule')" class="w-full h-10 bg-[#201f1f] hover:bg-[#2a2a2a] text-zinc-300 rounded-lg text-xs font-semibold cursor-pointer">
+        Keep Existing Slot
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- 6. Booking Details Modal -->
+<div id="modal-booking-details" class="fixed inset-0 z-50 bg-black/75 backdrop-blur-md hidden flex-col justify-end sm:justify-center sm:items-center p-3 sm:p-4">
+  <div class="w-full max-w-md bg-[#18181b] rounded-2xl p-space-md space-y-4 shadow-2xl border border-[#3f3f46]">
+    <div class="flex items-center justify-between border-b border-[#27272a] pb-3">
+      <div>
+        <span class="font-label-sm text-[10px] text-zinc-400 font-mono">ORDER #MN-8819</span>
+        <h3 class="font-title-md text-white font-semibold">Service Dossier & Invoice</h3>
+      </div>
+      <button onclick="appModals.close('modal-booking-details')" class="w-8 h-8 rounded-lg bg-[#27272a] hover:bg-[#3f3f46] flex items-center justify-center text-zinc-400 hover:text-white transition-colors cursor-pointer">
+        <span class="material-symbols-outlined text-[18px]">close</span>
+      </button>
+    </div>
+
+    <div class="space-y-2.5 text-xs">
+      <div class="flex justify-between py-1.5 border-b border-[#27272a]">
+        <span class="text-zinc-400">Service Category</span>
+        <span class="text-white font-medium">Deep Kitchen Sanitization</span>
+      </div>
+      <div class="flex justify-between py-1.5 border-b border-[#27272a]">
+        <span class="text-zinc-400">Assigned Craftsperson</span>
+        <span class="text-white font-medium">Sunita Devi (ID: MB-9921)</span>
+      </div>
+      <div class="flex justify-between py-1.5 border-b border-[#27272a]">
+        <span class="text-zinc-400">Scheduled Slot</span>
+        <span class="text-white font-medium" id="details-modal-slot">Tomorrow, 09:00 AM – 11:00 AM</span>
+      </div>
+      <div class="flex justify-between py-1.5 border-b border-[#27272a]">
+        <span class="text-zinc-400">Dispatch Address</span>
+        <span class="text-white font-medium truncate max-w-[200px]">#402 Lotus Orchid, Indiranagar</span>
+      </div>
+      <div class="flex justify-between py-1.5 border-b border-[#27272a]">
+        <span class="text-zinc-400">Standard Rate</span>
+        <span class="text-white font-medium">₹250 / hour</span>
+      </div>
+      <div class="flex justify-between py-1.5 border-b border-[#27272a]">
+        <span class="text-zinc-400">Estimated Duration</span>
+        <span class="text-white font-medium">2 hours</span>
+      </div>
+      <div class="flex justify-between py-1.5 border-b border-[#27272a]">
+        <span class="text-zinc-400">App Commission</span>
+        <span class="text-emerald-400 font-bold">₹0.00 (Zero Commission)</span>
+      </div>
+      <div class="flex justify-between py-2 text-sm font-semibold text-white">
+        <span>Estimated Total</span>
+        <span class="font-mono">₹500.00</span>
+      </div>
+    </div>
+
+    <div class="flex gap-2 pt-2 border-t border-[#27272a]">
+      <button onclick="appState.downloadInvoice('MN-8819')" class="flex-1 h-10 rounded-lg bg-[#201f1f] border border-[#3f3f46] text-white hover:bg-[#2a2a2a] text-xs font-semibold flex items-center justify-center gap-1.5 cursor-pointer">
+        <span class="material-symbols-outlined text-[16px]">download</span>
+        <span>Download Receipt</span>
+      </button>
+      <button onclick="toggleMapModal(true); appModals.close('modal-booking-details')" class="flex-1 h-10 rounded-lg bg-white text-black hover:bg-zinc-200 text-xs font-semibold flex items-center justify-center gap-1.5 cursor-pointer">
+        <span class="material-symbols-outlined text-[16px]">navigation</span>
+        <span>Track Live Location</span>
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- 7. Cancel Booking Modal -->
+<div id="modal-cancel-booking" class="fixed inset-0 z-50 bg-black/75 backdrop-blur-md hidden flex-col justify-end sm:justify-center sm:items-center p-3 sm:p-4">
+  <div class="w-full max-w-md bg-[#18181b] rounded-2xl p-space-md space-y-4 shadow-2xl border border-[#3f3f46]">
+    <div class="flex items-center justify-between border-b border-[#27272a] pb-3">
+      <div class="flex items-center gap-2">
+        <span class="material-symbols-outlined text-red-400 text-[20px]">cancel</span>
+        <h3 class="font-title-md text-white font-semibold">Cancel Appointment?</h3>
+      </div>
+      <button onclick="appModals.close('modal-cancel-booking')" class="w-8 h-8 rounded-lg bg-[#27272a] hover:bg-[#3f3f46] flex items-center justify-center text-zinc-400 hover:text-white transition-colors cursor-pointer">
+        <span class="material-symbols-outlined text-[18px]">close</span>
+      </button>
+    </div>
+    
+    <p class="text-xs text-zinc-300 leading-relaxed">
+      Are you sure you want to cancel booking <span class="text-white font-mono font-bold" id="cancel-booking-id">#MN-8819</span>? You will not be charged any fee. The artisan will be released back to the verified pool.
+    </p>
+
+    <div class="space-y-2">
+      <label class="block text-xs text-zinc-400">Reason for cancellation</label>
+      <select id="cancel-reason-select" class="w-full h-10 px-3 bg-[#201f1f] border border-[#27272a] rounded-lg text-white text-xs focus:outline-none focus:border-white">
+        <option>Schedule conflict / Need different day</option>
+        <option>Problem resolved myself</option>
+        <option>Booked by mistake</option>
+        <option>Other personal reason</option>
+      </select>
+    </div>
+
+    <div class="flex gap-2 pt-2 border-t border-[#27272a]">
+      <button onclick="appModals.close('modal-cancel-booking')" class="flex-1 h-10 bg-[#201f1f] hover:bg-[#2a2a2a] text-zinc-300 rounded-lg text-xs font-semibold cursor-pointer">
+        Don't Cancel
+      </button>
+      <button onclick="appState.confirmCancellation()" class="flex-1 h-10 bg-red-600/80 hover:bg-red-600 text-white rounded-lg text-xs font-semibold cursor-pointer transition-colors">
+        Confirm Cancel
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- 8. Edit Profile Modal -->
+<div id="modal-edit-profile" class="fixed inset-0 z-50 bg-black/75 backdrop-blur-md hidden flex-col justify-end sm:justify-center sm:items-center p-3 sm:p-4">
+  <div class="w-full max-w-md bg-[#18181b] rounded-2xl p-space-md space-y-4 shadow-2xl border border-[#3f3f46]">
+    <div class="flex items-center justify-between border-b border-[#27272a] pb-3">
+      <div class="flex items-center gap-2">
+        <span class="material-symbols-outlined text-white text-[20px]">edit_note</span>
+        <h3 class="font-title-md text-white font-semibold">Update Account Dossier</h3>
+      </div>
+      <button onclick="appModals.close('modal-edit-profile')" class="w-8 h-8 rounded-lg bg-[#27272a] hover:bg-[#3f3f46] flex items-center justify-center text-zinc-400 hover:text-white transition-colors cursor-pointer">
+        <span class="material-symbols-outlined text-[18px]">close</span>
+      </button>
+    </div>
+
+    <div class="space-y-3">
+      <div>
+        <label class="block text-xs font-semibold uppercase tracking-wider text-zinc-400 mb-1">Full Name</label>
+        <input id="edit-profile-name" type="text" value="Arjun Sharma" class="w-full h-10 px-3 bg-[#201f1f] border border-[#27272a] rounded-lg text-white text-sm focus:outline-none focus:border-white">
+      </div>
+      <div>
+        <label class="block text-xs font-semibold uppercase tracking-wider text-zinc-400 mb-1">Mobile Phone (OTP Verified)</label>
+        <input id="edit-profile-phone" type="tel" value="+91 98765 43210" class="w-full h-10 px-3 bg-[#201f1f] border border-[#27272a] rounded-lg text-white text-sm focus:outline-none focus:border-white">
+      </div>
+      <div>
+        <label class="block text-xs font-semibold uppercase tracking-wider text-zinc-400 mb-1">Email Address</label>
+        <input id="edit-profile-email" type="email" value="arjun.sharma@example.com" class="w-full h-10 px-3 bg-[#201f1f] border border-[#27272a] rounded-lg text-white text-sm focus:outline-none focus:border-white">
+      </div>
+    </div>
+
+    <div class="pt-2 border-t border-[#27272a]">
+      <button onclick="appState.saveProfile()" class="w-full h-11 bg-white text-black font-semibold rounded-lg flex items-center justify-center gap-2 hover:bg-zinc-200 transition-all cursor-pointer">
+        <span>Save Changes</span>
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- 9. Add Address Modal -->
+<div id="modal-add-address" class="fixed inset-0 z-50 bg-black/75 backdrop-blur-md hidden flex-col justify-end sm:justify-center sm:items-center p-3 sm:p-4">
+  <div class="w-full max-w-md bg-[#18181b] rounded-2xl p-space-md space-y-4 shadow-2xl border border-[#3f3f46]">
+    <div class="flex items-center justify-between border-b border-[#27272a] pb-3">
+      <div class="flex items-center gap-2">
+        <span class="material-symbols-outlined text-white text-[20px]">add_location_alt</span>
+        <h3 class="font-title-md text-white font-semibold">Add New Address</h3>
+      </div>
+      <button onclick="appModals.close('modal-add-address')" class="w-8 h-8 rounded-lg bg-[#27272a] hover:bg-[#3f3f46] flex items-center justify-center text-zinc-400 hover:text-white transition-colors cursor-pointer">
+        <span class="material-symbols-outlined text-[18px]">close</span>
+      </button>
+    </div>
+
+    <div class="space-y-3">
+      <div>
+        <label class="block text-xs font-semibold uppercase tracking-wider text-zinc-400 mb-1">Address Label</label>
+        <div class="flex gap-2">
+          <button type="button" onclick="appState.setAddressTag(this, 'Home')" class="address-tag-btn flex-1 py-1.5 rounded-lg border border-white bg-white text-black text-xs font-semibold cursor-pointer">Home</button>
+          <button type="button" onclick="appState.setAddressTag(this, 'Office')" class="address-tag-btn flex-1 py-1.5 rounded-lg border border-[#3f3f46] bg-[#201f1f] text-white text-xs font-medium cursor-pointer">Office</button>
+          <button type="button" onclick="appState.setAddressTag(this, 'Other')" class="address-tag-btn flex-1 py-1.5 rounded-lg border border-[#3f3f46] bg-[#201f1f] text-white text-xs font-medium cursor-pointer">Other</button>
+        </div>
+      </div>
+      <div>
+        <label class="block text-xs font-semibold uppercase tracking-wider text-zinc-400 mb-1">Flat, House no., Building</label>
+        <input id="new-addr-line1" type="text" placeholder="e.g. #204, Brigade Gateway" class="w-full h-10 px-3 bg-[#201f1f] border border-[#27272a] rounded-lg text-white text-sm focus:outline-none focus:border-white">
+      </div>
+      <div>
+        <label class="block text-xs font-semibold uppercase tracking-wider text-zinc-400 mb-1">Street / Area / Landmark</label>
+        <input id="new-addr-line2" type="text" placeholder="e.g. 12th Main, Indiranagar" class="w-full h-10 px-3 bg-[#201f1f] border border-[#27272a] rounded-lg text-white text-sm focus:outline-none focus:border-white">
+      </div>
+      <div class="grid grid-cols-2 gap-2">
+        <div>
+          <label class="block text-xs font-semibold uppercase tracking-wider text-zinc-400 mb-1">City</label>
+          <input id="new-addr-city" type="text" value="Bengaluru" class="w-full h-10 px-3 bg-[#201f1f] border border-[#27272a] rounded-lg text-white text-sm focus:outline-none focus:border-white">
+        </div>
+        <div>
+          <label class="block text-xs font-semibold uppercase tracking-wider text-zinc-400 mb-1">Pincode</label>
+          <input id="new-addr-pincode" type="text" placeholder="560038" class="w-full h-10 px-3 bg-[#201f1f] border border-[#27272a] rounded-lg text-white text-sm focus:outline-none focus:border-white">
+        </div>
+      </div>
+    </div>
+
+    <div class="pt-2 border-t border-[#27272a]">
+      <button onclick="appState.saveNewAddress()" class="w-full h-11 bg-white text-black font-semibold rounded-lg flex items-center justify-center gap-2 hover:bg-zinc-200 transition-all cursor-pointer">
+        <span>Save Address</span>
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- 10. Language Switcher Modal -->
+<div id="modal-language" class="fixed inset-0 z-50 bg-black/75 backdrop-blur-md hidden flex-col justify-end sm:justify-center sm:items-center p-3 sm:p-4">
+  <div class="w-full max-w-md bg-[#18181b] rounded-2xl p-space-md space-y-4 shadow-2xl border border-[#3f3f46]">
+    <div class="flex items-center justify-between border-b border-[#27272a] pb-3">
+      <div class="flex items-center gap-2">
+        <span class="material-symbols-outlined text-white text-[20px]">translate</span>
+        <h3 class="font-title-md text-white font-semibold">Select Application Language</h3>
+      </div>
+      <button onclick="appModals.close('modal-language')" class="w-8 h-8 rounded-lg bg-[#27272a] hover:bg-[#3f3f46] flex items-center justify-center text-zinc-400 hover:text-white transition-colors cursor-pointer">
+        <span class="material-symbols-outlined text-[18px]">close</span>
+      </button>
+    </div>
+
+    <div class="space-y-2">
+      <button onclick="appState.setLanguage('English', 'English')" class="w-full p-3 bg-[#201f1f] hover:bg-[#2a2a2a] rounded-xl border border-white text-white flex items-center justify-between cursor-pointer">
+        <div class="text-left font-medium">English (Default)</div>
+        <span class="material-symbols-outlined text-[18px]">check</span>
+      </button>
+      <button onclick="appState.setLanguage('हिन्दी', 'Hindi')" class="w-full p-3 bg-[#201f1f] hover:bg-[#2a2a2a] rounded-xl border border-[#27272a] hover:border-white text-white flex items-center justify-between cursor-pointer">
+        <div class="text-left font-medium">हिन्दी (Hindi)</div>
+      </button>
+      <button onclick="appState.setLanguage('ಕನ್ನಡ', 'Kannada')" class="w-full p-3 bg-[#201f1f] hover:bg-[#2a2a2a] rounded-xl border border-[#27272a] hover:border-white text-white flex items-center justify-between cursor-pointer">
+        <div class="text-left font-medium">ಕನ್ನಡ (Kannada)</div>
+      </button>
+      <button onclick="appState.setLanguage('தமிழ்', 'Tamil')" class="w-full p-3 bg-[#201f1f] hover:bg-[#2a2a2a] rounded-xl border border-[#27272a] hover:border-white text-white flex items-center justify-between cursor-pointer">
+        <div class="text-left font-medium">தமிழ் (Tamil)</div>
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- 11. Terms of Service & Privacy Modal -->
+<div id="modal-terms" class="fixed inset-0 z-50 bg-black/75 backdrop-blur-md hidden flex-col justify-end sm:justify-center sm:items-center p-3 sm:p-4">
+  <div class="w-full max-w-md bg-[#18181b] rounded-2xl p-space-md space-y-4 shadow-2xl border border-[#3f3f46]">
+    <div class="flex items-center justify-between border-b border-[#27272a] pb-3">
+      <div class="flex items-center gap-2">
+        <span class="material-symbols-outlined text-white text-[20px]">policy</span>
+        <h3 class="font-title-md text-white font-semibold">Terms & Privacy Charter</h3>
+      </div>
+      <button onclick="appModals.close('modal-terms')" class="w-8 h-8 rounded-lg bg-[#27272a] hover:bg-[#3f3f46] flex items-center justify-center text-zinc-400 hover:text-white transition-colors cursor-pointer">
+        <span class="material-symbols-outlined text-[18px]">close</span>
+      </button>
+    </div>
+
+    <div class="space-y-3 max-h-72 overflow-y-auto pr-1 text-xs text-zinc-300 leading-relaxed">
+      <div>
+        <h4 class="text-white font-semibold text-sm mb-1">1. Direct-Connect Guarantee</h4>
+        <p>Mistri Bhai operates as an open community index connecting home residents with verified independent craftspeople. We charge 0% commission on service transactions.</p>
+      </div>
+      <div>
+        <h4 class="text-white font-semibold text-sm mb-1">2. Transparent Pricing</h4>
+        <p>All hourly rates and estimates are agreed directly between the patron and the technician. No middleman surcharge or hidden fee is ever applied.</p>
+      </div>
+      <div>
+        <h4 class="text-white font-semibold text-sm mb-1">3. Privacy & Safety</h4>
+        <p>Your address and contact details are only dispatched to the artisan you explicitly book. All background verification tokens are certified by the Local Guild.</p>
+      </div>
+    </div>
+
+    <div class="pt-2 border-t border-[#27272a]">
+      <button onclick="appModals.close('modal-terms')" class="w-full h-10 bg-white text-black font-semibold rounded-lg text-xs cursor-pointer">
+        Understood & Accept
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- Hidden File Input for Real Document Upload -->
+<input type="file" id="real-file-upload" class="hidden" accept=".pdf,.png,.jpg,.jpeg" onchange="appState.handleRealFileUpload(this)">
+
+<!-- ============================================================== -->
+<!-- COMPREHENSIVE APPLICATION ENGINE & CONTROLLER                  -->
+<!-- ============================================================== -->
+<script src="src/js/app.js"></script>
+
+</body>
 </html>

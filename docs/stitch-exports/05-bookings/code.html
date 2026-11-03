@@ -1,0 +1,174 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"><meta content="mobile_tab" name="shell-type"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{width:100vw;margin:0;padding:0;background-color:#ffffff;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        background: "#ffffff",
+        surface: "#ffffff",
+        "surface-container-low": "#fafafa",
+        "surface-container": "#f4f4f5",
+        "surface-container-high": "#ebebed",
+        "surface-container-highest": "#e4e4e7",
+        "surface-container-lowest": "#ffffff",
+        "on-surface": "#09090b",
+        "on-surface-variant": "#52525b",
+        primary: "#09090b",
+        "on-primary": "#ffffff",
+        secondary: "#71717a",
+        border: "#e4e4e7"
+      },
+      borderRadius: {
+        DEFAULT: "0.125rem",
+        lg: "0.375rem",
+        xl: "0.75rem",
+        full: "9999px"
+      },
+      spacing: {
+        margin: "3rem",
+        "space-md": "1rem",
+        "space-sm": "0.5rem",
+        "space-lg": "1.5rem",
+        gutter: "1.5rem",
+        "space-xl": "2.5rem",
+        "space-xs": "0.25rem",
+        "gutter-mobile": "1rem",
+        "margin-mobile": "1.25rem"
+      },
+      fontFamily: {
+        "display-lg-mobile": ["Geist", "sans-serif"],
+        "title-md": ["Geist", "sans-serif"],
+        "headline-sm": ["Geist", "sans-serif"],
+        "label-sm": ["Geist", "sans-serif"],
+        "display-lg": ["Geist", "sans-serif"],
+        "headline-lg": ["Geist", "sans-serif"],
+        "body-lg": ["Geist", "sans-serif"],
+        "body-sm": ["Geist", "sans-serif"],
+        "headline-xl-mobile": ["Geist", "sans-serif"],
+        "headline-xl": ["Geist", "sans-serif"],
+        "label-md": ["Geist", "sans-serif"],
+        "headline-md": ["Geist", "sans-serif"],
+        "body-md": ["Geist", "sans-serif"],
+        "mono-metric": ["Geist", "sans-serif"]
+      },
+      fontSize: {
+        "display-lg-mobile": ["36px", { lineHeight: "42px", letterSpacing: "-0.025em", fontWeight: "600" }],
+        "title-md": ["16px", { lineHeight: "24px", letterSpacing: "-0.005em", fontWeight: "500" }],
+        "headline-sm": ["20px", { lineHeight: "28px", letterSpacing: "-0.01em", fontWeight: "600" }],
+        "label-sm": ["11px", { lineHeight: "14px", letterSpacing: "0.05em", fontWeight: "600" }],
+        "headline-xl-mobile": ["28px", { lineHeight: "34px", letterSpacing: "-0.02em", fontWeight: "600" }],
+        "label-md": ["13px", { lineHeight: "18px", letterSpacing: "0.02em", fontWeight: "500" }],
+        "body-sm": ["12px", { lineHeight: "18px", letterSpacing: "0.01em", fontWeight: "400" }],
+        "mono-metric": ["14px", { lineHeight: "20px", letterSpacing: "0.02em", fontWeight: "600" }]
+      }
+    }
+  }
+};</script></head><body class="bg-[#131313] text-[#e5e2e1] antialiased flex flex-col min-h-screen selection:bg-neutral-800 selection:text-white overflow-x-hidden"><header class="fixed top-0 w-full z-50 pt-safe bg-[#131313]/90 backdrop-blur-xl border-b border-neutral-800 shadow-sm"><div class="h-16 px-gutter-mobile flex items-center justify-between gap-space-sm"><div class="flex items-center gap-2 min-w-0"><div class="w-9 h-9 flex items-center justify-center"><img alt="Mistri Bhai Emblem" class="h-8 w-8 object-contain filter invert mix-blend-screen" src="https://lh3.googleusercontent.com/aida/AEtjO1WgfMUJlYYxA6i0b6vJWRDhH9qWfO3OZUIj2_LTGP4hZqDFP12Jn-NqkVPA1xXBm35_Jr_G_eoaANMYCspwO0p51evhZBOnYqINt-TCKL6kFfdya5x3AqeuL6077V5kidElfwtX7sCI_0Ed7QFXrvVciYo0wIidJujTy7fhJv2h7rjk6LLL_cWaB6DOUKSPdGYOTf2_KmOP6l2qkb8gnpCtopx0dJs6w3X8j1Uj2TY"></div><span class="font-bold text-lg tracking-tight text-white font-headline-sm">Mistri Bhai</span></div><div class="flex items-center gap-space-sm flex-shrink-0"><button aria-label="Profile" class="w-9 h-9 rounded-full bg-[#1c1b1b] border border-neutral-800 text-white flex items-center justify-center flex-shrink-0 hover:bg-neutral-800 active:scale-95 transition-all"><span class="material-symbols-outlined text-[19px] text-[#e5e2e1]">person</span></button></div></div></header><main class="flex-1 w-full bg-[#131313] pt-16 pb-24"><div class="flex flex-col w-full px-gutter-mobile space-y-space-md pt-3">
+<!-- Micro-interaction / Toast notification layer -->
+<div class="fixed top-20 left-4 right-4 z-50 transform -translate-y-28 opacity-0 transition-all duration-300 pointer-events-none flex items-center justify-between p-space-md bg-neutral-900 text-white shadow-xl rounded-xl border border-neutral-800" id="live-toast">
+<div class="flex items-center gap-space-sm min-w-0">
+<span class="w-2 h-2 rounded-full bg-white animate-ping"></span>
+<span class="font-body-sm text-body-sm truncate" id="toast-message">Rajesh Sharma is 1.8 km away</span>
+</div>
+<span class="font-label-sm text-label-sm text-neutral-400 font-mono uppercase tracking-wider">LIVE</span>
+</div>
+<!-- Location Indicator Bar -->
+<div class="w-full bg-[#1c1b1b] border border-neutral-800 rounded-xl p-space-sm flex items-center justify-between shadow-sm"><div class="flex items-center gap-space-xs min-w-0"><svg class="w-4 h-4 text-neutral-400 flex-shrink-0" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><path d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" stroke-linecap="round" stroke-linejoin="round"></path><path d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="font-label-sm text-label-sm uppercase tracking-wider text-neutral-400 flex-shrink-0">LOCATION:</span><span class="font-label-sm text-label-sm text-white font-medium truncate">Indiranagar, Bengaluru</span></div><button class="font-label-sm text-label-sm text-neutral-300 hover:text-white transition-colors flex items-center gap-1 uppercase tracking-wider flex-shrink-0 focus:outline-none font-medium" type="button"><span class="">CHANGE</span><svg class="w-3.5 h-3.5 text-neutral-400" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><path d="M8.25 4.5l7.5 7.5-7.5 7.5" stroke-linecap="round" stroke-linejoin="round"></path></svg></button></div>
+<!-- Screen Header Module -->
+<div class="flex items-baseline justify-between pt-space-xs"><div class=""><h1 class="font-headline-xl-mobile text-headline-xl-mobile text-white tracking-tight font-semibold">My Bookings</h1><p class="font-body-sm text-body-sm text-neutral-400 mt-0.5">Verified ateliers &amp; scheduled visits</p></div><div class="flex items-center gap-1.5 px-3 py-1 bg-white text-black rounded-full shadow-sm"><span class="w-1.5 h-1.5 rounded-full bg-black animate-pulse"></span><span class="font-label-sm text-label-sm text-black font-semibold tracking-wide">2 ACTIVE</span></div></div>
+<!-- Segmented Filter Control -->
+<div class="w-full bg-[#1c1b1b] p-1 rounded-xl flex items-center gap-1 border border-neutral-800" role="tablist"><button aria-selected="true" class="flex-1 py-2 text-center rounded-lg bg-white text-neutral-900 shadow-sm font-label-md text-label-md font-semibold transition-all" id="tab-active" onclick="switchFilter('active')" role="tab">Active (2)</button><button aria-selected="false" class="flex-1 py-2 text-center rounded-lg bg-transparent text-neutral-400 hover:text-white font-label-md text-label-md transition-all font-medium" id="tab-completed" onclick="switchFilter('completed')" role="tab">Completed (14)</button><button aria-selected="false" class="flex-1 py-2 text-center rounded-lg bg-transparent text-neutral-400 hover:text-white font-label-md text-label-md transition-all font-medium" id="tab-cancelled" onclick="switchFilter('cancelled')" role="tab">Cancelled (1)</button></div>
+<!-- Main Active Content Feed -->
+<div class="space-y-space-md" id="active-group"><div class="w-full bg-[#1c1b1b] rounded-xl p-space-md border border-neutral-800 shadow-sm space-y-space-md transition-all duration-200 hover:border-neutral-700"><div class="flex items-center justify-between"><div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[#201f1f] border border-neutral-700"><span class="w-1.5 h-1.5 rounded-full bg-neutral-400"></span><span class="font-label-sm text-label-sm text-white tracking-widest font-semibold">CONFIRMED • TOMORROW</span></div><span class="font-mono-metric text-mono-metric text-neutral-400 font-mono">#MN-8819</span></div><div><div class="font-label-sm text-label-sm text-neutral-400 uppercase tracking-wider mb-0.5">House Care Atelier</div><h2 class="font-headline-sm text-headline-sm text-white tracking-tight leading-snug">Deep Kitchen Sanitization &amp; Mopping</h2></div><div class="bg-[#201f1f] border border-neutral-800 p-space-sm rounded-lg flex items-center justify-between"><div class="flex items-center gap-space-sm min-w-0"><div class="relative w-11 h-11 rounded-lg overflow-hidden flex-shrink-0 bg-neutral-800 border border-neutral-700"><img class="w-full h-full object-cover" data-alt="Professional studio portrait of Sunita Devi" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBGefPmbcjGyB1U3gMibLc4G1IOn9_T1mLVdLnv7r9z_S57dPBnVKm5S2lscrssLw8SID-Df7cDk844eqgzH0H2cALKPk_QJbFs4PO4S1S_CoZqY8RVOz_WVHiv0BPeN16sMzPgSmUJs7sIuV2i7argmVzXHyWKg-P5WAKma-TqzAcD5aW_PpRCFTjOLep7_e15B-preO2jO6HYs08-OPx6FKmdMGcNa53WgIRc9lg"></div><div class="min-w-0"><div class="flex items-center gap-1.5"><span class="font-title-md text-title-md text-white font-medium truncate">Sunita Devi</span><svg class="w-4 h-4 text-white flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path clip-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" fill-rule="evenodd"></path></svg></div><div class="flex items-center gap-2 mt-0.5 text-neutral-400"><span class="font-body-sm text-body-sm truncate">House Help Specialist</span><span class="text-xs">•</span><span class="font-label-sm text-label-sm text-white font-medium flex items-center gap-0.5">★ 4.95</span></div></div></div><div class="text-right flex-shrink-0"><span class="font-label-sm text-label-sm text-neutral-400 uppercase block">Est. Cost</span><span class="font-mono-metric text-mono-metric text-white font-bold">₹500</span></div></div><div class="space-y-space-xs text-neutral-300 pt-space-xs"><div class="flex items-start gap-2.5"><svg class="w-4 h-4 text-neutral-400 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><path d="M6.75 3v2.25M17.25 3v2.253M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5" stroke-linecap="round" stroke-linejoin="round"></path></svg><div class="flex-1 font-body-sm text-body-sm text-white">Tomorrow, 09:00 AM – 11:00 AM</div></div><div class="flex items-center justify-between pt-1 border-t border-neutral-800"><span class="font-label-sm text-label-sm uppercase tracking-wider text-neutral-400">Billing Calculation</span><span class="font-mono-metric text-mono-metric text-neutral-400">2 hrs @ ₹250/hr</span></div></div><div class="grid grid-cols-3 gap-2 pt-space-xs"><button class="h-10 rounded-lg bg-[#201f1f] text-white hover:bg-neutral-800 border border-neutral-800 font-label-md text-label-md font-medium transition-all flex items-center justify-center" onclick="handleBookingAction('Reschedule modal opened for #MN-8819')">Reschedule</button><button class="h-10 rounded-lg bg-[#201f1f] text-white hover:bg-neutral-800 border border-neutral-800 font-label-md text-label-md font-medium transition-all flex items-center justify-center" onclick="handleBookingAction('Details loaded for #MN-8819')">Details</button><button class="h-10 rounded-lg bg-[#131313] text-neutral-400 hover:text-white border border-neutral-800 font-label-md text-label-md font-medium transition-all flex items-center justify-center" onclick="handleBookingAction('Cancellation options for #MN-8819')">Cancel</button></div></div></div>
+<!-- Past / Completed Section -->
+<div class="pt-space-sm space-y-space-sm"><div class="flex items-center justify-between"><h2 class="font-title-md text-title-md text-white font-semibold tracking-tight">Recent History</h2><button class="font-label-sm text-label-sm text-neutral-400 hover:text-white uppercase tracking-wider font-semibold transition-colors" onclick="switchFilter('completed')">View All (14)</button></div><div class="w-full bg-[#1c1b1b] border border-neutral-800 rounded-xl p-space-md space-y-space-sm shadow-sm"><div class="flex items-center justify-between"><span class="font-label-sm text-label-sm text-neutral-400 uppercase tracking-wider">Completed • 14 Oct</span><div class="flex items-center text-white text-xs gap-0.5 font-label-sm"><span class="text-white">★★★★★</span><span class="text-neutral-400 ml-1 font-semibold">5.0</span></div></div><div><h3 class="font-title-md text-title-md text-white font-medium">Wooden Door Latch &amp; Hinge Alignment</h3><p class="font-body-sm text-body-sm text-neutral-400 mt-0.5">Vikram Singh • Master Carpenter</p></div><div class="flex items-center justify-between pt-1 border-t border-neutral-800"><span class="font-mono-metric text-mono-metric text-white font-bold">Paid ₹450</span><span class="font-label-sm text-label-sm text-neutral-400 font-medium">UPI / GPay Verified</span></div><div class="grid grid-cols-2 gap-2 pt-space-xs"><button class="h-10 rounded-lg bg-white text-black hover:bg-neutral-200 font-label-md text-label-md font-semibold transition-all flex items-center justify-center gap-1.5 shadow-sm" onclick="handleBookingAction('Rebooking Vikram Singh')"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><path d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0l3.181 3.183a8.25 8.25 0 0013.803-3.7M4.031 9.865a8.25 8.25 0 0113.803-3.7l3.181 3.182m0-4.991v4.99" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="">Book Again</span></button><button class="h-10 rounded-lg bg-[#201f1f] border border-neutral-800 text-neutral-300 hover:text-white hover:bg-neutral-800 font-label-md text-label-md font-medium transition-all flex items-center justify-center gap-1.5 shadow-xs" onclick="handleBookingAction('Invoice PDF generated for download')"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><path d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5M16.5 12L12 16.5m0 0L7.5 12m4.5 4.5V3" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="">Invoice (PDF)</span></button></div></div></div>
+<!-- Bengaluru Guild Help Support Callout -->
+
+<!-- Live Specialist Tracking Modal -->
+<div class="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm hidden flex-col justify-end p-4" id="map-modal">
+<div class="w-full bg-[#1c1b1b] rounded-2xl p-space-md space-y-space-md shadow-2xl border border-neutral-800"><div class="flex items-center justify-between"><div><span class="font-label-sm text-label-sm text-neutral-400 uppercase tracking-widest font-semibold">LIVE TRANSIT</span><h2 class="font-headline-sm text-headline-sm text-white font-semibold">Rajesh Sharma • En Route</h2></div><button class="w-8 h-8 rounded-lg bg-[#2a2a2a] flex items-center justify-center text-neutral-400 hover:text-white" onclick="toggleMapModal(false)"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><path d="M6 18L18 6M6 6l12 12" stroke-linecap="round" stroke-linejoin="round"></path></svg></button></div><div class="w-full h-48 rounded-xl bg-neutral-900 relative overflow-hidden bg-cover bg-center border border-neutral-800" data-location="Indiranagar, Bengaluru, India" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDsInhgYlbsXIoVFZoaYSnUlZwkCGoEJeO0dYG-_pnwuTS_xIryN7nf25riYJBLtQVssW22hxDcU86hkJi_agERR-N9YfL2VB-3hvO_UOpdeKizMGE18XOmP2QSyK1JRZ6KHll6eaCU4oNIlb4P-7q9koit10DOyvQ7O5CPv60PNtB7dIrcAQvpyudad-NUGNIcAX4SdZHw6bfVFLSBxznGQaYB-Uz2_7yv52J1hLE')"><div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent"></div><div class="absolute bottom-3 left-3 right-3 flex items-center justify-between p-2.5 rounded-lg bg-[#131313]/90 backdrop-blur-md shadow-md border border-neutral-800"><div class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-white animate-ping"></span><span class="font-label-md text-label-md text-white font-semibold">100 Feet Rd &gt; 12th Main</span></div><span class="font-mono-metric text-mono-metric text-white font-bold">12 mins away</span></div></div><div class="flex gap-2"><button class="flex-1 h-11 rounded-lg bg-white text-black font-label-md text-label-md font-semibold flex items-center justify-center gap-2 hover:bg-neutral-200 shadow-sm" onclick="handleSpecialistContact('Call initiated with Rajesh Sharma')"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><path d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="">Call Rajesh</span></button><button class="px-5 h-11 rounded-lg bg-[#201f1f] hover:bg-neutral-800 border border-neutral-700 text-white font-label-md text-label-md font-medium" onclick="toggleMapModal(false)">Dismiss</button></div></div>
+</div>
+</div>
+<script>
+  // Ensure the App Shell "Bookings" tab is highlighted
+  (function setActiveShellTab() {
+    const navLinks = document.querySelectorAll('nav a');
+    navLinks.forEach(link => {
+      const path = link.getAttribute('data-path');
+      const textSpan = link.querySelector('span:last-child');
+      const iconSpan = link.querySelector('span:first-child');
+      if (path === 'bookings') {
+        link.classList.remove('text-neutral-500');
+        link.classList.add('text-neutral-900');
+        if (textSpan) textSpan.classList.add('font-bold');
+      } else {
+        link.classList.remove('text-neutral-900');
+        link.classList.add('text-neutral-500');
+        if (textSpan) textSpan.classList.remove('font-bold');
+      }
+    });
+  })();
+
+  // Segment Filter Tab Toggle with micro feedback
+  function switchFilter(type) {
+    const activeBtn = document.getElementById('tab-active');
+    const compBtn = document.getElementById('tab-completed');
+    const cancelBtn = document.getElementById('tab-cancelled');
+    const activeGroup = document.getElementById('active-group');
+
+    // Reset styles
+    [activeBtn, compBtn, cancelBtn].forEach(btn => {
+      btn.className = "flex-1 py-2 text-center rounded-lg bg-transparent text-neutral-600 hover:text-neutral-900 font-label-md text-label-md transition-all font-medium";
+      btn.setAttribute('aria-selected', 'false');
+    });
+
+    if (type === 'active') {
+      activeBtn.className = "flex-1 py-2 text-center rounded-lg bg-white text-neutral-900 shadow-sm font-label-md text-label-md font-semibold transition-all border border-black/5";
+      activeBtn.setAttribute('aria-selected', 'true');
+      activeGroup.style.display = 'block';
+      showToast('Showing 2 Active bookings');
+    } else if (type === 'completed') {
+      compBtn.className = "flex-1 py-2 text-center rounded-lg bg-white text-neutral-900 shadow-sm font-label-md text-label-md font-semibold transition-all border border-black/5";
+      compBtn.setAttribute('aria-selected', 'true');
+      showToast('Viewing 14 Completed records');
+    } else if (type === 'cancelled') {
+      cancelBtn.className = "flex-1 py-2 text-center rounded-lg bg-white text-neutral-900 shadow-sm font-label-md text-label-md font-semibold transition-all border border-black/5";
+      cancelBtn.setAttribute('aria-selected', 'true');
+      showToast('1 Cancelled booking on file');
+    }
+  }
+
+  // Toast feedback micro-interaction
+  function showToast(message) {
+    const toast = document.getElementById('live-toast');
+    const msgEl = document.getElementById('toast-message');
+    msgEl.textContent = message;
+    toast.classList.remove('opacity-0', '-translate-y-28');
+    toast.classList.add('opacity-100', 'translate-y-0');
+    setTimeout(() => {
+      toast.classList.remove('opacity-100', 'translate-y-0');
+      toast.classList.add('opacity-0', '-translate-y-28');
+    }, 2800);
+  }
+
+  function handleSpecialistContact(msg) {
+    showToast(msg);
+  }
+
+  function handleBookingAction(msg) {
+    showToast(msg);
+  }
+
+  function toggleMapModal(show) {
+    const modal = document.getElementById('map-modal');
+    if (show) {
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    } else {
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+  }
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-[#131313]/95 backdrop-blur-xl border-t border-neutral-800 shadow-md"><div class="flex items-center justify-around h-16 px-gutter-mobile"><a class="flex flex-col items-center justify-center min-w-[44px] min-h-[44px] px-space-xs text-neutral-400 hover:text-white transition-colors group" data-path="home" href="#"><span class="material-symbols-outlined text-[22px] transition-transform group-active:scale-95">home</span><span class="font-label-sm text-label-sm mt-1 tracking-wider uppercase">Home</span></a><a class="flex flex-col items-center justify-center min-w-[44px] min-h-[44px] px-space-xs text-neutral-400 hover:text-white transition-colors group" data-path="services" href="#"><span class="material-symbols-outlined text-[22px] transition-transform group-active:scale-95">grid_view</span><span class="font-label-sm text-label-sm mt-1 tracking-wider uppercase">Services</span></a><a class="flex flex-col items-center justify-center min-w-[44px] min-h-[44px] px-space-xs text-white transition-colors group" data-path="bookings" href="#"><span class="material-symbols-outlined text-[22px] transition-transform group-active:scale-95 text-white">calendar_today</span><span class="font-label-sm text-label-sm mt-1 tracking-wider uppercase font-bold text-white">Bookings</span></a><a class="flex flex-col items-center justify-center min-w-[44px] min-h-[44px] px-space-xs text-neutral-400 hover:text-white transition-colors group" data-path="settings" href="#"><span class="material-symbols-outlined text-[22px] transition-transform group-active:scale-95">settings</span><span class="font-label-sm text-label-sm mt-1 tracking-wider uppercase">Settings</span></a></div></nav>
+
+</body></html>
